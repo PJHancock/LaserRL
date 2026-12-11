@@ -41,8 +41,8 @@ class Puzzle:
         if not np.isfinite(self.source_angle):
             raise ValueError("source_angle must be finite")
         for point in (self.source, self.target):
-            if len(point) != 2 or not np.all(np.isfinite(point)) or not np.all((np.asarray(point) > 0) & (np.asarray(point) < 1)):
-                raise ValueError("source and target must lie inside the unit board")
+            if len(point) != 2 or not np.all(np.isfinite(point)) or not np.all((np.asarray(point) >= 0) & (np.asarray(point) <= 1)):
+                raise ValueError("source and target must lie on or inside the unit board")
         tx, ty = self.target
         if min(tx, ty, 1-tx, 1-ty) < self.target_radius:
             raise ValueError("target circle must fit inside the board")
@@ -111,28 +111,37 @@ def ray_rectangle(origin, direction, rect):
 
 
 class ContinuousOpticsEnv(gym.Env):
-    """Simultaneous bounded (dx,dy,dtheta) actions for all preset mirrors.
+    """Apply bounded (dx,dy,dtheta) proposals to all mirrors together.
 
     reset(options={"mirror_poses": poses}) replays an exact pose. Passing
     start_poses selects uniformly from a finite training bank; otherwise resets
-    sample legal, unsolved poses over the full board. A rejected joint action
+    sample legal, unsolved poses over the full board. A rejected action
     leaves every mirror unchanged. Boundary positions are projected before
     collision validation. Conservative circular mirror clearances avoid overlap.
+    An optional scene_generator can replace the puzzle on each reset, provided
+    every generated puzzle keeps the same mirror and obstacle counts.
     """
     metadata = {"render_modes": ["ansi", "svg", "rgb_array"], "render_fps": 10}
 
-    def __init__(self, puzzle=None, *, start_poses=None, max_steps=100,
+    def __init__(self, puzzle=None, *, start_poses=None, scene_generator=None, max_steps=100,
                  max_move=0.05, max_rotation=math.pi/12, gamma=0.99,
                  step_cost=0.01, success_reward=10.0, shaping_scale=1.0,
-                 invalid_cost=0.01, max_reflections=32, render_mode=None):
+                 invalid_cost=0.01, max_reflections=32, render_mode=None,
+                 translation_cost=0.0, rotation_cost=0.0, reflection_bonus=0.0,
+                 include_reflection_history=False):
         super().__init__()
         self.puzzle = puzzle or Puzzle()
         self.num_mirrors = self.puzzle.num_mirrors
+        self.num_obstacles = len(self.puzzle.obstacles)
+        self.mirror_length = self.puzzle.mirror_length
+        self.scene_generator = scene_generator
+        if scene_generator is not None and start_poses is not None:
+            raise ValueError("Random scene generation cannot be combined with a fixed start_poses bank")
         if max_steps < 1 or int(max_steps) != max_steps or max_reflections < 1 or int(max_reflections) != max_reflections:
             raise ValueError("step and reflection limits must be positive integers")
-        if not np.all(np.isfinite([max_move,max_rotation,gamma,step_cost,success_reward,shaping_scale,invalid_cost])) or min(max_move,max_rotation) <= 0 or not 0 < gamma <= 1:
+        if not np.all(np.isfinite([max_move,max_rotation,gamma,step_cost,success_reward,shaping_scale,invalid_cost,translation_cost,rotation_cost,reflection_bonus])) or min(max_move,max_rotation) <= 0 or not 0 < gamma <= 1:
             raise ValueError("Invalid action scale, gamma, or reward coefficient")
-        if min(step_cost,success_reward,shaping_scale,invalid_cost) < 0:
+        if min(step_cost,success_reward,shaping_scale,invalid_cost,translation_cost,rotation_cost,reflection_bonus) < 0:
             raise ValueError("Reward coefficients must be nonnegative")
         if render_mode not in (None, *self.metadata["render_modes"]):
             raise ValueError("Unknown render_mode")
@@ -140,6 +149,10 @@ class ContinuousOpticsEnv(gym.Env):
         self.max_move, self.max_rotation, self.gamma = max_move, max_rotation, gamma
         self.step_cost, self.success_reward = step_cost, success_reward
         self.shaping_scale, self.invalid_cost = shaping_scale, invalid_cost
+        self.translation_cost, self.rotation_cost = translation_cost, rotation_cost
+        self.reflection_bonus = reflection_bonus
+        self.include_reflection_history = bool(include_reflection_history)
+        self.reflected_mirrors = set()
         self.render_mode = render_mode
         self.start_poses = None
         if start_poses is not None:
@@ -149,6 +162,9 @@ class ContinuousOpticsEnv(gym.Env):
             self.start_poses = np.stack([self.validate_poses(p) for p in bank])
         low = np.zeros(8+4*self.num_mirrors+4*len(self.puzzle.obstacles),dtype=np.float32)
         high = np.ones_like(low)
+        if self.include_reflection_history or self.reflection_bonus > 0:
+            low = np.concatenate((low, np.zeros(self.num_mirrors, dtype=np.float32)))
+            high = np.concatenate((high, np.ones(self.num_mirrors, dtype=np.float32)))
         low[2:4] = -1
         for i in range(self.num_mirrors):
             low[7+4*i+2:7+4*i+4] = -1
@@ -252,16 +268,40 @@ class ContinuousOpticsEnv(gym.Env):
         for rect in p.obstacles:
             values.extend(rect)
         values.append(max(0.0,1-self.steps/self.max_steps))
+        if self.include_reflection_history or self.reflection_bonus > 0:
+            values.extend(float(i in self.reflected_mirrors) for i in range(self.num_mirrors))
         return np.asarray(values,dtype=np.float32)
 
     def _info(self, **extra):
         return {"solved":bool(self.trace["solved"]),"miss_distance":self.trace["distance"],
-                "steps":self.steps,"mirror_poses":self.mirror_poses.copy(),"ray_stop":self.trace["stop"],**extra}
+                "steps":self.steps,"mirror_poses":self.mirror_poses.copy(),"ray_stop":self.trace["stop"],
+                "scene_fingerprint":self.puzzle.fingerprint,**extra}
 
     def reset(self, *, seed=None, options=None):
         super().reset(seed=seed)
         self.steps = 0
+        self.reflected_mirrors = set()
         options = options or {}
+        puzzle = options.get("puzzle")
+        if puzzle is None and self.scene_generator is not None:
+            puzzle = self.scene_generator(self.np_random)
+        if puzzle is not None:
+            if isinstance(puzzle, dict):
+                puzzle = dict(puzzle)
+                puzzle["source"] = tuple(puzzle["source"])
+                puzzle["target"] = tuple(puzzle["target"])
+                puzzle["solution"] = tuple(tuple(row) for row in puzzle["solution"])
+                puzzle["obstacles"] = tuple(tuple(row) for row in puzzle["obstacles"])
+                puzzle = Puzzle(**puzzle)
+            if not isinstance(puzzle, Puzzle):
+                raise TypeError("options['puzzle'] must be a Puzzle or serialized Puzzle mapping")
+            if (
+                puzzle.num_mirrors != self.num_mirrors
+                or len(puzzle.obstacles) != self.num_obstacles
+                or puzzle.mirror_length != self.mirror_length
+            ):
+                raise ValueError("A generated puzzle must preserve mirror count, obstacle count, and mirror length")
+            self.puzzle = puzzle
         self.start_index = None
         if "mirror_poses" in options:
             self.mirror_poses = self.validate_poses(options["mirror_poses"])
@@ -282,29 +322,41 @@ class ContinuousOpticsEnv(gym.Env):
         action = np.asarray(action,dtype=float)
         if action.shape != self.action_space.shape or not np.all(np.isfinite(action)):
             raise ValueError(f"Expected finite action of shape {self.action_space.shape}")
-        deltas = np.clip(action,-1,1).reshape(self.num_mirrors,3)*[self.max_move,self.max_move,self.max_rotation]
-        candidate = self.mirror_poses+deltas
+        proposals = np.clip(action,-1,1).reshape(self.num_mirrors,3)
+        candidate = self.mirror_poses + proposals*[self.max_move,self.max_move,self.max_rotation]
         candidate[:,2] %= np.pi
-        extents = self.puzzle.mirror_length/2*np.abs(np.column_stack((np.cos(candidate[:,2]),np.sin(candidate[:,2]))))
-        candidate[:,:2] = np.clip(candidate[:,:2],extents,1-extents)
+        extent = self.puzzle.mirror_length/2*np.abs(np.column_stack((np.cos(candidate[:,2]),np.sin(candidate[:,2]))))
+        candidate[:,:2] = np.clip(candidate[:,:2],extent,1-extent)
         valid = True
         try:
             candidate = self.validate_poses(candidate)
         except ValueError:
             valid = False
         old_potential = -self.trace["distance"]
+        translation = 0.0
+        rotation = 0.0
         if valid:
+            translation = float(np.linalg.norm(candidate[:, :2] - self.mirror_poses[:, :2], axis=1).sum())
+            angular_delta = (candidate[:, 2] - self.mirror_poses[:, 2] + np.pi/2) % np.pi - np.pi/2
+            rotation = float(np.abs(angular_delta).sum())
             self.mirror_poses = candidate
         self.trace = self.trace_beam(self.mirror_poses)
         self.steps += 1
+        newly_reflected = set(self.trace['hits']) - self.reflected_mirrors
+        self.reflected_mirrors.update(newly_reflected)
+        reflection_reward = self.reflection_bonus * len(newly_reflected)
         solved = bool(self.trace["solved"])
         potential = 0.0 if solved else -self.trace["distance"]
         shaping = self.shaping_scale*(self.gamma*potential-old_potential)
-        reward = -self.step_cost + self.success_reward*solved + shaping - self.invalid_cost*(not valid)
+        movement_penalty = self.translation_cost*translation + self.rotation_cost*rotation
+        reward = -self.step_cost + self.success_reward*solved + shaping - self.invalid_cost*(not valid) - movement_penalty + reflection_reward
         terminated = solved
         truncated = bool(self.steps >= self.max_steps and not solved)
         self._finished = terminated or truncated
-        return self._obs(), float(reward), terminated, truncated, self._info(action_valid=valid,shaping_reward=shaping)
+        return self._obs(), float(reward), terminated, truncated, self._info(action_valid=valid,shaping_reward=shaping,
+            translation=translation, rotation=rotation, movement_penalty=movement_penalty,
+            reflection_reward=reflection_reward, reflection_hits=tuple(self.trace['hits']),
+            reflected_mirrors=tuple(sorted(self.reflected_mirrors)))
 
     def frame(self):
         return {"poses":self.mirror_poses.tolist(),"trace":self.trace,"steps":self.steps,"solved":self.trace["solved"]}
