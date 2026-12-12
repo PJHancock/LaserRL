@@ -1,8 +1,12 @@
 # Laser Optics Reinforcement Learning
 
 A Gymnasium environment where PPO learns to steer mirrors so a laser reaches a
-target. The project includes single- and two-mirror puzzles, obstacles, randomized
+target. The environment includes single- and two-mirror puzzles, obstacles, randomized
 scenes, training and evaluation tools, a policy viewer, and browser playback.
+This environment is the experimental testbed for the research questions in
+*Learning Generalization through Diversity in LaserRL*. The [research writeup](https://drive.google.com/file/d/1Erakm6agfFDuwEpwDkTPmRdvTNO5dO4G/view?usp=sharing)
+describes the experiments and results, and the [project presentation](https://docs.google.com/presentation/d/1IzylbHsvqbIi7031ZfxesZqGdeIeRuRA/edit?usp=sharing&ouid=114438142545074573548&rtpof=true&sd=true)
+provides a visual overview of the same questions and findings.
 
 ## Example policy rollouts
 
@@ -11,12 +15,12 @@ baseline and single-mirror PPO use the same held-out, obstacle-free scene.
 
 <table>
   <tr>
-    <td align="center"><img src="figures/random-policy-baseline.gif" alt="Uniform random actions on a held-out single-mirror puzzle without a barrier" width="300"><br><strong>Random-action baseline</strong><br>Samples random mirror moves, failing to solve this held-out start within 100 steps.</td>
-    <td align="center"><img src="figures/single-mirror-ppo.gif" alt="One-mirror PPO policy solving the same held-out puzzle as the random baseline" width="300"><br><strong>Single-mirror PPO</strong><br>Trained across varied mirror poses, it solves the same held-out scene in 2 steps.</td>
+    <td align="center"><img src="assets/random-policy-baseline.gif" alt="Uniform random actions on a held-out single-mirror puzzle without a barrier" width="300"><br><strong>Random-action baseline</strong><br>Samples random mirror moves, failing to solve this held-out start within 100 steps.</td>
+    <td align="center"><img src="assets/single-mirror-ppo.gif" alt="One-mirror PPO policy solving the same held-out puzzle as the random baseline" width="300"><br><strong>Single-mirror PPO</strong><br>Trained across varied mirror poses, it solves the same held-out scene in 2 steps.</td>
   </tr>
   <tr>
-    <td align="center"><img src="figures/two-mirror-dagger.gif" alt="RRT route-teacher DAgger policy solving a two-mirror barrier puzzle" width="300"><br><strong>Two-mirror RRT + DAgger + PPO</strong><br> The policy is initialized with RRT routes, receives additional direction from the learner-state corrections, and then PPO fine-tuned. It solves this barrier scene in 18 steps.</td>
-    <td align="center"><img src="figures/barrier-right.gif" alt="Final canonicalized generalized DAgger policy solving a held-out two-mirror puzzle with the barrier on the right wall" width="300"><br><strong>Canonicalized generalized DAgger</strong><br> Canonicalized boards and DAgger corrections support increased generalization, allowing the policy to perform well on this held-out right-barrier example in 26 steps (83.9% ± 6.5 pp mean test rate).</td>
+    <td align="center"><img src="assets/two-mirror-dagger.gif" alt="RRT route-teacher DAgger policy solving a two-mirror barrier puzzle" width="300"><br><strong>Two-mirror RRT + DAgger + PPO</strong><br> The policy is initialized with RRT routes, receives additional direction from the learner-state corrections, and then PPO fine-tuned. It solves this barrier scene in 18 steps.</td>
+    <td align="center"><img src="assets/barrier-right.gif" alt="Final canonicalized generalized DAgger policy solving a held-out two-mirror puzzle with the barrier on the right wall" width="300"><br><strong>Canonicalized generalized DAgger</strong><br> Canonicalized boards and DAgger corrections support increased generalization, allowing the policy to perform well on this held-out right-barrier example in 26 steps (83.9% ± 6.5 pp mean test rate).</td>
   </tr>
 </table>
 
@@ -54,7 +58,7 @@ to rotate it. Use `--puzzle relay` for a two-mirror puzzle.
 | `experiments/scripts/` | Scripts for individual studies and transfer evaluations. |
 | `experiments/` | Frozen scene splits and run outputs. |
 | `tests/` | Environment and experiment checks. |
-| `figures/` | Animated policy rollouts displayed above. |
+| `assets/` | Animated policy rollouts displayed above. |
 
 ## Experiments
 
