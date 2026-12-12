@@ -1,0 +1,32 @@
+{
+  "phase": "524288 PPO steps before continuation",
+  "matched_test": {
+    "seed_rates": [
+      54.6875,
+      73.4375,
+      62.5
+    ],
+    "mean_rate": 63.541666666666664,
+    "sd_percentage_points": 7.690012010538229,
+    "mean_invalid_actions_by_seed": [
+      45.5625,
+      27.296875,
+      38.40625
+    ]
+  },
+  "fresh_confirmation": {
+    "seed_rates": [
+      54.6875,
+      65.625,
+      54.6875
+    ],
+    "mean_rate": 58.333333333333336,
+    "sd_percentage_points": 5.155986946151909,
+    "mean_invalid_actions_by_seed": [
+      47.59375,
+      35.75,
+      48.625
+    ]
+  },
+  "note": "Captured from the completed 524288-step phase before saved test summaries were updated after continuing PPO."
+}

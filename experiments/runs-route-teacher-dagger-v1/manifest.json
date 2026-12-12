@@ -1,0 +1,62 @@
+{
+  "format": "route-teacher-dagger-v1",
+  "task": "same narrow certified barrier family as route-teacher-v2",
+  "source_run": "experiments/runs-route-teacher-v2",
+  "source_run_manifest_sha256": "79347521ed66f21bda6e25fc7d029ac52af4286701eafa739a479aaabf10236d",
+  "matched_banks": "validation and test random_start banks copied from route-teacher-v2",
+  "fresh_confirmation_seed": {
+    "layout": 98101,
+    "start": 98201
+  },
+  "conditions": {
+    "dagger_ppo": "route BC initialization, three learner-state correction rounds, then PPO fine-tuning",
+    "reference_ppo": "saved from-scratch PPO baseline from route-teacher-v2",
+    "reference_route_bc_ppo": "saved route-BC PPO baseline from route-teacher-v2"
+  },
+  "dagger_rounds": 3,
+  "episodes_per_round": 16,
+  "label_stride": 16,
+  "correction_epochs_per_round": 15,
+  "initial_demonstration_count": 256,
+  "initial_demonstration_steps": 8940,
+  "training_budget_per_seed": 262144,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "confirmation_count": 64,
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "source_sha256": {
+    "experiments/scripts/route_teacher_dagger_experiment.py": "533cf47abcceaa270bbfd56d75258c8207d51177b5106356ebb32899ddbc62ef",
+    "experiments/scripts/route_teacher_experiment.py": "ce8541b27a5a0b7203866df818c4d84aab6da0b634da16f22eb6c082d02caf31",
+    "experiments/scripts/required_two_mirror_test.py": "21e7b9d36ab2ea977a739f06d8b1ae4d859faaf7a14676037d315ad9985645c1",
+    "src/optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec"
+  },
+  "test_note": "Matched historical test bank plus fresh confirmation bank; test data never selects checkpoints."
+}

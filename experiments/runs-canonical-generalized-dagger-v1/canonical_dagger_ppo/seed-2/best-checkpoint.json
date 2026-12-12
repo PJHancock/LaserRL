@@ -1,0 +1,10 @@
+{
+  "method": "canonical_generalized_dagger_extended",
+  "seed": 2,
+  "additional_steps": 32768,
+  "total_steps": 1867777,
+  "episodes": 192,
+  "solve_rate": 0.9583333333333334,
+  "mean_invalid_actions": 8.833333333333334,
+  "mean_solve_steps": 23.304347826086957
+}

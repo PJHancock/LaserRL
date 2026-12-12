@@ -1,0 +1,10 @@
+condition,seed,episodes,solve_rate,mean_invalid_actions
+reference_ppo,0,64,0.0,7.28125
+reference_ppo,1,64,0.0,11.03125
+reference_ppo,2,64,0.0,8.109375
+reference_route_bc_ppo,0,64,0.546875,47.09375
+reference_route_bc_ppo,1,64,0.484375,54.0
+reference_route_bc_ppo,2,64,0.5,50.0
+dagger_ppo,0,64,0.71875,31.390625
+dagger_ppo,1,64,0.75,26.90625
+dagger_ppo,2,64,0.625,38.65625

@@ -1,0 +1,66 @@
+{
+  "format": "raw-generalized-ablation-v1",
+  "task": "same randomized certified layouts, starts, validation/test banks, and D4 orientations as canonicalized generalized DAgger",
+  "representation": "raw world-coordinate observations and actions; no canonicalizing wrapper",
+  "paired_canonical_run": "experiments/runs-canonical-generalized-dagger-v1",
+  "initial_checkpoint_run": "experiments/runs-route-teacher-dagger-v2",
+  "demonstrations": "the exact saved generalized DAgger correction states/actions per seed, transformed from canonical coordinates into uniformly sampled D4 world orientations; labels and counts are otherwise unchanged",
+  "ppo_training": "fresh certified generalized layout and unsolved random legal mirror start on each reset; random D4 orientation; raw observation/action coordinates",
+  "training_steps": {
+    "initial_phase_per_seed": 524288,
+    "continuation_1_per_seed": 524288,
+    "continuation_2_per_seed": {
+      "seed-2": 524288
+    }
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "validation_base_layouts": 24,
+  "test_base_layouts": 64,
+  "symmetries_per_layout": 8,
+  "checkpoint_selection": "Highest solve rate on the paired validation bank; test scenes do not select checkpoints.",
+  "correction_epochs_per_round": 15,
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "source_sha256": {
+    "experiments/scripts/raw_generalized_ablation.py": "620d297cda20e57db5989d3438a3668fda86c8ea545f184a8f4f730a9f794db2",
+    "experiments/scripts/canonicalized_generalized_dagger.py": "e040c8d26ebb8aeb054b48955faa5d6bb2119c59e6c2c593d077bb9e0605a784",
+    "experiments/scripts/generalized_scene_generator.py": "b949a4691097cd01cb97e540133c7638b0753f5071cd1838d107ae66718e5ba7",
+    "experiments/scripts/route_teacher_experiment.py": "ce8541b27a5a0b7203866df818c4d84aab6da0b634da16f22eb6c082d02caf31",
+    "src/symmetry.py": "9772822dfd4ef08416e3b30b96c53679bfc91d2fd5f86f3c10f014d4e4898306",
+    "src/optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "experiments/scripts/raw_generalized_ablation_report.py": "1165e2fa85e1280f390204391bf086d34ddb576e2c541004c3f204cf38bd21e3",
+    "src/policy_viewer.py": "dee37d5affae9e9c728624b190e9b0dc775cee851ed8d1c50aef1580e3967fc4"
+  },
+  "banks_sha256": "327d2454bec205ab4aa9b393e1288cd4a11024568aaf17ef16ef5cf97752ec3d",
+  "conditions": {
+    "raw_coordinates": "generalized DAgger and PPO with direct world-coordinate inputs and outputs",
+    "canonicalized": "the paired generalized DAgger and PPO model with canonical-frame observation/action wrapper"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "condition": "beam_path",
+    "seed": 0,
+    "policy": "ppo",
+    "split": "test",
+    "episodes": 128,
+    "solve_rate": 0.8671875,
+    "mean_return": 8.6303124554219,
+    "mean_episode_steps": 21.3125,
+    "mean_solve_steps": 9.26126126126126,
+    "mean_miss_distance": 0.03329965307752791
+  },
+  {
+    "condition": "beam_path",
+    "seed": 1,
+    "policy": "ppo",
+    "split": "test",
+    "episodes": 128,
+    "solve_rate": 0.828125,
+    "mean_return": 8.167241198276244,
+    "mean_episode_steps": 23.71875,
+    "mean_solve_steps": 7.886792452830188,
+    "mean_miss_distance": 0.04964400845457967
+  },
+  {
+    "condition": "beam_path",
+    "seed": 2,
+    "policy": "ppo",
+    "split": "test",
+    "episodes": 128,
+    "solve_rate": 0.84375,
+    "mean_return": 8.358792226513508,
+    "mean_episode_steps": 22.5078125,
+    "mean_solve_steps": 8.157407407407407,
+    "mean_miss_distance": 0.04228206146851184
+  },
+  {
+    "condition": "beam_path",
+    "seed": 3,
+    "policy": "ppo",
+    "split": "test",
+    "episodes": 128,
+    "solve_rate": 0.8046875,
+    "mean_return": 7.896387842461205,
+    "mean_episode_steps": 26.203125,
+    "mean_solve_steps": 8.29126213592233,
+    "mean_miss_distance": 0.05556156492670582
+  },
+  {
+    "condition": "beam_path",
+    "seed": 4,
+    "policy": "ppo",
+    "split": "test",
+    "episodes": 128,
+    "solve_rate": 0.765625,
+    "mean_return": 7.446978614026051,
+    "mean_episode_steps": 28.8515625,
+    "mean_solve_steps": 7.071428571428571,
+    "mean_miss_distance": 0.061489810786501564
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "method": "canonical_generalized_dagger",
+    "seed": 0,
+    "episodes": 512,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 25.515625,
+    "mean_solve_steps": 24.434782608695652
+  },
+  {
+    "method": "initial_dagger",
+    "seed": 1,
+    "episodes": 192,
+    "solve_rate": 0.375,
+    "mean_invalid_actions": 15.75,
+    "mean_solve_steps": 41.666666666666664
+  },
+  {
+    "method": "canonical_generalized_dagger",
+    "seed": 1,
+    "episodes": 512,
+    "solve_rate": 0.8125,
+    "mean_invalid_actions": 17.4375,
+    "mean_solve_steps": 23.03846153846154
+  },
+  {
+    "method": "initial_dagger",
+    "seed": 2,
+    "episodes": 192,
+    "solve_rate": 0.4583333333333333,
+    "mean_invalid_actions": 18.625,
+    "mean_solve_steps": 34.27272727272727
+  },
+  {
+    "method": "canonical_generalized_dagger",
+    "seed": 2,
+    "episodes": 512,
+    "solve_rate": 0.59375,
+    "mean_invalid_actions": 32.484375,
+    "mean_solve_steps": 33.81578947368421
+  }
+]

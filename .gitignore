@@ -2,5 +2,8 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-experiments/runs*/
+# Keep the policies and experiment metadata used by the policy viewer. Training
+# traces and intermediate checkpoints are not needed to replay saved policies.
+experiments/runs*/**/*.monitor.csv
+experiments/runs*/**/checkpoint-*.zip
 .DS_Store

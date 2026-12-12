@@ -1,0 +1,374 @@
+{
+  "question": "How does the number of distinct mirror starting poses used for training affect held-out performance?",
+  "training_budget_steps": 131072,
+  "held_out_test_poses_per_seed": 64,
+  "test_bank_note": "The same 64 test poses are reused across counts and seeds; reported per-seed rates are paired on that bank.",
+  "training_bank_sampling": "Nested prefix subsets of one shared 128-pose bank: each count n uses the first n poses, and all five PPO seeds at that count use the same subset. Seeds vary PPO randomness, not pose-bank composition.",
+  "independent_bank_comparison": "See experiments/runs-single-random-start-banks/random-start-bank-comparison.png for independently sampled pose subsets per seed.",
+  "seed_sources": {
+    "1,16,128 seeds 0-2": "experiments/runs-single",
+    "1,16,128 seeds 3-4 and all 4,64 seeds": "experiments/runs-single-diversity-expanded"
+  },
+  "conditions": [
+    {
+      "start_count": 1,
+      "ppo_test_by_seed": {
+        "0": 0.96875,
+        "1": 0.953125,
+        "2": 0.96875,
+        "3": 0.953125,
+        "4": 0.96875
+      },
+      "ppo_test_mean": 0.9625,
+      "ppo_test_sd": 0.00855816496101822,
+      "ppo_test_min": 0.953125,
+      "ppo_test_max": 0.96875,
+      "random_test_mean": 0.175,
+      "random_test_seed_count": 5,
+      "validation_curve": [
+        {
+          "steps": 0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        {
+          "steps": 16384,
+          "mean": 0.4375,
+          "min": 0.25,
+          "max": 0.875
+        },
+        {
+          "steps": 32768,
+          "mean": 0.875,
+          "min": 0.875,
+          "max": 0.875
+        },
+        {
+          "steps": 49152,
+          "mean": 0.875,
+          "min": 0.875,
+          "max": 0.875
+        },
+        {
+          "steps": 65536,
+          "mean": 0.875,
+          "min": 0.875,
+          "max": 0.875
+        },
+        {
+          "steps": 81920,
+          "mean": 0.875,
+          "min": 0.875,
+          "max": 0.875
+        },
+        {
+          "steps": 98304,
+          "mean": 0.7875,
+          "min": 0.4375,
+          "max": 0.875
+        },
+        {
+          "steps": 114688,
+          "mean": 0.7875,
+          "min": 0.4375,
+          "max": 0.875
+        },
+        {
+          "steps": 131072,
+          "mean": 0.875,
+          "min": 0.875,
+          "max": 0.875
+        }
+      ]
+    },
+    {
+      "start_count": 4,
+      "ppo_test_by_seed": {
+        "0": 0.859375,
+        "1": 0.671875,
+        "2": 0.796875,
+        "3": 0.890625,
+        "4": 0.796875
+      },
+      "ppo_test_mean": 0.803125,
+      "ppo_test_sd": 0.08385254915624211,
+      "ppo_test_min": 0.671875,
+      "ppo_test_max": 0.890625,
+      "random_test_mean": 0.175,
+      "random_test_seed_count": 5,
+      "validation_curve": [
+        {
+          "steps": 0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        {
+          "steps": 16384,
+          "mean": 0.55,
+          "min": 0.25,
+          "max": 0.75
+        },
+        {
+          "steps": 32768,
+          "mean": 0.725,
+          "min": 0.6875,
+          "max": 0.75
+        },
+        {
+          "steps": 49152,
+          "mean": 0.725,
+          "min": 0.6875,
+          "max": 0.75
+        },
+        {
+          "steps": 65536,
+          "mean": 0.7375,
+          "min": 0.6875,
+          "max": 0.75
+        },
+        {
+          "steps": 81920,
+          "mean": 0.7125,
+          "min": 0.625,
+          "max": 0.75
+        },
+        {
+          "steps": 98304,
+          "mean": 0.7375,
+          "min": 0.6875,
+          "max": 0.75
+        },
+        {
+          "steps": 114688,
+          "mean": 0.75,
+          "min": 0.75,
+          "max": 0.75
+        },
+        {
+          "steps": 131072,
+          "mean": 0.7375,
+          "min": 0.6875,
+          "max": 0.75
+        }
+      ]
+    },
+    {
+      "start_count": 16,
+      "ppo_test_by_seed": {
+        "0": 0.890625,
+        "1": 0.9375,
+        "2": 0.921875,
+        "3": 0.875,
+        "4": 0.953125
+      },
+      "ppo_test_mean": 0.915625,
+      "ppo_test_sd": 0.03240068961457456,
+      "ppo_test_min": 0.875,
+      "ppo_test_max": 0.953125,
+      "random_test_mean": 0.175,
+      "random_test_seed_count": 5,
+      "validation_curve": [
+        {
+          "steps": 0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        {
+          "steps": 16384,
+          "mean": 0.6375,
+          "min": 0.5,
+          "max": 0.75
+        },
+        {
+          "steps": 32768,
+          "mean": 0.7875,
+          "min": 0.75,
+          "max": 0.875
+        },
+        {
+          "steps": 49152,
+          "mean": 0.75,
+          "min": 0.75,
+          "max": 0.75
+        },
+        {
+          "steps": 65536,
+          "mean": 0.75,
+          "min": 0.75,
+          "max": 0.75
+        },
+        {
+          "steps": 81920,
+          "mean": 0.7625,
+          "min": 0.75,
+          "max": 0.8125
+        },
+        {
+          "steps": 98304,
+          "mean": 0.75,
+          "min": 0.75,
+          "max": 0.75
+        },
+        {
+          "steps": 114688,
+          "mean": 0.75,
+          "min": 0.75,
+          "max": 0.75
+        },
+        {
+          "steps": 131072,
+          "mean": 0.75,
+          "min": 0.75,
+          "max": 0.75
+        }
+      ]
+    },
+    {
+      "start_count": 64,
+      "ppo_test_by_seed": {
+        "0": 0.984375,
+        "1": 0.96875,
+        "2": 0.96875,
+        "3": 0.953125,
+        "4": 0.96875
+      },
+      "ppo_test_mean": 0.96875,
+      "ppo_test_sd": 0.011048543456039806,
+      "ppo_test_min": 0.953125,
+      "ppo_test_max": 0.984375,
+      "random_test_mean": 0.175,
+      "random_test_seed_count": 5,
+      "validation_curve": [
+        {
+          "steps": 0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        {
+          "steps": 16384,
+          "mean": 0.7,
+          "min": 0.4375,
+          "max": 0.875
+        },
+        {
+          "steps": 32768,
+          "mean": 0.875,
+          "min": 0.8125,
+          "max": 0.9375
+        },
+        {
+          "steps": 49152,
+          "mean": 0.875,
+          "min": 0.8125,
+          "max": 0.9375
+        },
+        {
+          "steps": 65536,
+          "mean": 0.9,
+          "min": 0.875,
+          "max": 0.9375
+        },
+        {
+          "steps": 81920,
+          "mean": 0.925,
+          "min": 0.875,
+          "max": 0.9375
+        },
+        {
+          "steps": 98304,
+          "mean": 0.9125,
+          "min": 0.8125,
+          "max": 0.9375
+        },
+        {
+          "steps": 114688,
+          "mean": 0.9125,
+          "min": 0.875,
+          "max": 0.9375
+        },
+        {
+          "steps": 131072,
+          "mean": 0.9125,
+          "min": 0.8125,
+          "max": 0.9375
+        }
+      ]
+    },
+    {
+      "start_count": 128,
+      "ppo_test_by_seed": {
+        "0": 0.96875,
+        "1": 0.96875,
+        "2": 0.96875,
+        "3": 0.96875,
+        "4": 0.984375
+      },
+      "ppo_test_mean": 0.971875,
+      "ppo_test_sd": 0.006987712429686843,
+      "ppo_test_min": 0.96875,
+      "ppo_test_max": 0.984375,
+      "random_test_mean": 0.175,
+      "random_test_seed_count": 5,
+      "validation_curve": [
+        {
+          "steps": 0,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        {
+          "steps": 16384,
+          "mean": 0.875,
+          "min": 0.8125,
+          "max": 0.9375
+        },
+        {
+          "steps": 32768,
+          "mean": 0.8875,
+          "min": 0.8125,
+          "max": 0.9375
+        },
+        {
+          "steps": 49152,
+          "mean": 0.9,
+          "min": 0.8125,
+          "max": 0.9375
+        },
+        {
+          "steps": 65536,
+          "mean": 0.9125,
+          "min": 0.8125,
+          "max": 0.9375
+        },
+        {
+          "steps": 81920,
+          "mean": 0.9375,
+          "min": 0.9375,
+          "max": 0.9375
+        },
+        {
+          "steps": 98304,
+          "mean": 0.9375,
+          "min": 0.9375,
+          "max": 0.9375
+        },
+        {
+          "steps": 114688,
+          "mean": 0.925,
+          "min": 0.875,
+          "max": 0.9375
+        },
+        {
+          "steps": 131072,
+          "mean": 0.9375,
+          "min": 0.9375,
+          "max": 0.9375
+        }
+      ]
+    }
+  ]
+}

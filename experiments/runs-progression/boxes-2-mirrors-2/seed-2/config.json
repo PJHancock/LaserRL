@@ -1,0 +1,53 @@
+{
+  "mode": "randomized_scenes",
+  "boxes": 2,
+  "mirrors": 2,
+  "seed": 2,
+  "requested_timesteps": 131072,
+  "scene_generator": {
+    "box_count": 2,
+    "mirror_count": 2,
+    "box_width": 0.12,
+    "box_height": 0.14,
+    "mirror_length": 0.2,
+    "source": [
+      0.08,
+      0.5
+    ],
+    "target": [
+      0.8,
+      0.82
+    ],
+    "target_radius": 0.04,
+    "source_angle": 0.0,
+    "max_attempts": 3000
+  },
+  "env": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "split_sha256": "5f914bdaeb637762e081c7d6ea6d62b3f74036537ed5b191ad6a1db3c6177bf8",
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "selection": "maximum validation solve rate; ties keep earliest",
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "experiment_source_sha256": "24a9b9c96140400732ff0c5e4ae11e35b53cccf2febfd38c3ee95a4aed8c5875"
+}

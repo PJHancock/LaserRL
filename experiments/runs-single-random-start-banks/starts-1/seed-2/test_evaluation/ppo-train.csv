@@ -1,0 +1,2 @@
+episode,return,solved,steps,solve_steps,miss_distance,truncated,invalid_actions
+0,10.219437174508439,1,7,7,0.0,0,0

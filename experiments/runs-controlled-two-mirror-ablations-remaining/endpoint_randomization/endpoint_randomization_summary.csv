@@ -1,0 +1,5 @@
+condition,seed_count,episodes_per_seed,own_test_mean_solve_rate,own_test_sd_solve_rate,common_random_endpoints_mean_solve_rate,common_random_endpoints_sd_solve_rate
+fixed_source_fixed_goal,5,128,0.921875,0.009568,0.126562,0.028384
+fixed_source_random_goal,5,128,0.582812,0.098759,0.168750,0.025073
+random_source_fixed_goal,5,128,0.356250,0.107063,0.253125,0.026837
+random_source_random_goal,5,128,0.246875,0.052872,0.262500,0.060161

@@ -1,0 +1,4 @@
+condition,seed,episodes,solve_rate,mean_invalid_actions,mean_solve_steps
+raw_generalized_dagger,0,512,0.005859375,75.53515625,57.0
+raw_generalized_dagger,1,512,0.0,77.810546875,
+raw_generalized_dagger,2,512,0.0,83.646484375,

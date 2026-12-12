@@ -1,0 +1,2 @@
+condition,seed,episodes,solve_rate,mean_return,mean_episode_steps,mean_solve_steps,mean_miss_distance,mean_invalid_actions
+dagger_ppo,0,64,0.484375,4.280653340794669,62.15625,21.870967741935484,0.2554207053011889,48.3125

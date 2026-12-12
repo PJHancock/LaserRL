@@ -1,0 +1,8 @@
+{
+  "test_scenes": 64,
+  "planned": 64,
+  "replayed_solves": 64,
+  "invalid_actions": 0,
+  "mean_steps": 35.23,
+  "maximum_steps": 86
+}

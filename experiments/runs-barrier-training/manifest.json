@@ -1,0 +1,95 @@
+{
+  "format": "source-goal-scenes-v1",
+  "puzzle": {
+    "name": "required-two-mirrors",
+    "source": [
+      0.08,
+      0.5
+    ],
+    "source_angle": 0.0,
+    "target": [
+      0.8,
+      0.82
+    ],
+    "target_radius": 0.04,
+    "mirror_length": 0.2,
+    "solution": [
+      [
+        0.22,
+        0.5,
+        0.7853981633974483
+      ],
+      [
+        0.22,
+        0.84,
+        0.7681636128976943
+      ]
+    ],
+    "obstacles": [
+      [
+        0.37559108123501284,
+        0.0,
+        0.08,
+        0.7580185478530375
+      ]
+    ]
+  },
+  "conditions": {
+    "near_witness": {
+      "start": "near_witness"
+    },
+    "random_start": {
+      "start": "random"
+    }
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "training": "fresh policy for each condition and seed; new certified barrier each episode",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps_per_model": 262144,
+  "validation_interval": 16384,
+  "bank_source": "experiments/runs-required-two-mirrors",
+  "bank_sha256": "1d57824a7bf381e56b84aa17d92791bc55c3c521add2ea21f85256da062ca91c",
+  "benchmark_usage": "validation selects each condition checkpoint; previously evaluated test is exploratory, not an untouched final holdout",
+  "selection": "highest own-start validation solve rate; ties use higher mean return; exact ties retain earliest",
+  "start_distributions": {
+    "near_witness": "per mirror: uniform position offset \u00b10.015 per axis and angle offset \u00b10.1 radians; reject illegal or solved starts",
+    "random_start": "uniform legal unsolved joint mirror poses"
+  },
+  "collision_rule": "all mirror actions applied jointly; the complete action is rejected if any proposed pose is invalid",
+  "source_sha256": {
+    "train_barrier.py": "82700057adec4ffe087163214f0fa979aff4cbca30e8c94b64f0e59bf81f2166",
+    "required_two_mirror_test.py": "87e6ba6d202a68da376784d83f003244081052144427a2dd8c65c9dfee6744d4",
+    "optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "optics_experiment.py": "02b66d4796a0feefb2d873353bc29f0a87331aa2817d85445f7bdf24483dd619"
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  }
+}

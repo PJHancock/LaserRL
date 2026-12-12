@@ -1,0 +1,26 @@
+{
+  "original_transitions": 5241,
+  "augmented_transitions": 10482,
+  "observation_mirror_blocks": {
+    "mirror_1": [
+      7,
+      10
+    ],
+    "mirror_2": [
+      11,
+      14
+    ]
+  },
+  "action_blocks": {
+    "mirror_1": [
+      0,
+      2
+    ],
+    "mirror_2": [
+      3,
+      5
+    ]
+  },
+  "policy": "append the slot-swapped copy of every flexible-planner transition; keep shared scene and obstacle fields unchanged",
+  "ppo_environment": "unchanged; augmentation is used only for behavior cloning"
+}

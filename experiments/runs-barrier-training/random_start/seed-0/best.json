@@ -1,0 +1,11 @@
+{
+  "steps": 0,
+  "episodes": 32,
+  "solve_rate": 0.0,
+  "mean_return": -0.5162811000641254,
+  "mean_episode_steps": 100.0,
+  "mean_solve_steps": null,
+  "mean_miss_distance": 0.49363910697811,
+  "mean_invalid_actions": 1.0625,
+  "episodes_50plus_invalid": 0.0
+}

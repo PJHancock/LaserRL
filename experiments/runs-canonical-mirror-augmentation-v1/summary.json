@@ -1,0 +1,74 @@
+[
+  {
+    "condition": "canonicalized_checkpoint",
+    "seed": 0,
+    "episodes": 512,
+    "solve_rate": 0.765625,
+    "mean_invalid_actions": 25.75,
+    "mean_solve_steps": 27.285714285714285
+  },
+  {
+    "condition": "canonicalized_plus_repeat_control",
+    "seed": 0,
+    "episodes": 512,
+    "solve_rate": 0.765625,
+    "mean_invalid_actions": 25.75,
+    "mean_solve_steps": 27.285714285714285
+  },
+  {
+    "condition": "canonicalized_plus_mirror_augmentation",
+    "seed": 0,
+    "episodes": 512,
+    "solve_rate": 0.765625,
+    "mean_invalid_actions": 25.75,
+    "mean_solve_steps": 27.285714285714285
+  },
+  {
+    "condition": "canonicalized_checkpoint",
+    "seed": 1,
+    "episodes": 512,
+    "solve_rate": 0.890625,
+    "mean_invalid_actions": 11.1875,
+    "mean_solve_steps": 22.54385964912281
+  },
+  {
+    "condition": "canonicalized_plus_repeat_control",
+    "seed": 1,
+    "episodes": 512,
+    "solve_rate": 0.890625,
+    "mean_invalid_actions": 11.1875,
+    "mean_solve_steps": 22.54385964912281
+  },
+  {
+    "condition": "canonicalized_plus_mirror_augmentation",
+    "seed": 1,
+    "episodes": 512,
+    "solve_rate": 0.890625,
+    "mean_invalid_actions": 11.1875,
+    "mean_solve_steps": 22.54385964912281
+  },
+  {
+    "condition": "canonicalized_checkpoint",
+    "seed": 2,
+    "episodes": 512,
+    "solve_rate": 0.859375,
+    "mean_invalid_actions": 15.390625,
+    "mean_solve_steps": 19.927272727272726
+  },
+  {
+    "condition": "canonicalized_plus_repeat_control",
+    "seed": 2,
+    "episodes": 512,
+    "solve_rate": 0.859375,
+    "mean_invalid_actions": 15.390625,
+    "mean_solve_steps": 19.927272727272726
+  },
+  {
+    "condition": "canonicalized_plus_mirror_augmentation",
+    "seed": 2,
+    "episodes": 512,
+    "solve_rate": 0.859375,
+    "mean_invalid_actions": 15.390625,
+    "mean_solve_steps": 19.927272727272726
+  }
+]

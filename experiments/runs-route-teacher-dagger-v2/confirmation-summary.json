@@ -1,0 +1,65 @@
+[
+  {
+    "condition": "reference_ppo",
+    "seed": 0,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_invalid_actions": 7.28125
+  },
+  {
+    "condition": "reference_ppo",
+    "seed": 1,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_invalid_actions": 11.03125
+  },
+  {
+    "condition": "reference_ppo",
+    "seed": 2,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_invalid_actions": 8.109375
+  },
+  {
+    "condition": "reference_route_bc_ppo",
+    "seed": 0,
+    "episodes": 64,
+    "solve_rate": 0.546875,
+    "mean_invalid_actions": 47.09375
+  },
+  {
+    "condition": "reference_route_bc_ppo",
+    "seed": 1,
+    "episodes": 64,
+    "solve_rate": 0.484375,
+    "mean_invalid_actions": 54.0
+  },
+  {
+    "condition": "reference_route_bc_ppo",
+    "seed": 2,
+    "episodes": 64,
+    "solve_rate": 0.5,
+    "mean_invalid_actions": 50.0
+  },
+  {
+    "condition": "dagger_ppo",
+    "seed": 0,
+    "episodes": 64,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 31.390625
+  },
+  {
+    "condition": "dagger_ppo",
+    "seed": 1,
+    "episodes": 64,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 26.90625
+  },
+  {
+    "condition": "dagger_ppo",
+    "seed": 2,
+    "episodes": 64,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 38.65625
+  }
+]

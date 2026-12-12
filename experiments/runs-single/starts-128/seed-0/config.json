@@ -1,0 +1,33 @@
+{
+  "size": "128",
+  "seed": 0,
+  "requested_timesteps": 131072,
+  "env": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "split_sha256": "5294b54a47c9bf847c1d623c54683524b368b93293d5111b810326608b0d6bf0",
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "selection": "maximum validation solve rate; ties keep earliest",
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "environment_source_sha256": "340db3bffd68c5e3e7adab6ab4f4ebd0a529c4df8341ddbfe4ec9a96f521712c"
+}

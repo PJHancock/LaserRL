@@ -1,0 +1,67 @@
+{
+  "format": "switched-mirror-permutation-augmentation-policy-test-v1",
+  "source_flexible_policy_run": "experiments/runs-switched-mirror-policy-v1",
+  "source_flexible_manifest_sha256": "c9b2aeb400bb1124198aa28d9a706a5bfd99c16dfdd150f31d6306f82f1fdac7",
+  "source_flexible_demonstrations_sha256": "9f4d1a0b6a68ac97342ece50042ea6b77690d6d76487245b680aa44d3dca76e3",
+  "source_test_bank_sha256": "87ed848fa19fbb7ee50fe6a5b2df7fb626e9f867d122023b01ad7d252eb58b3e",
+  "conditions": {
+    "fixed_assignment_reference": "saved route-teacher-v2 best checkpoints",
+    "flexible_no_augmentation": "saved flexible-planner policy checkpoints from switched-mirror-policy-v1",
+    "flexible_with_permutation_augmentation": "new policy trained from flexible-planner routes plus mirror-slot-swapped BC examples"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ppo_timesteps_per_seed": 262144,
+  "bc_epochs": 60,
+  "bc_batch_size": 64,
+  "bc_sample_slots_per_epoch": 8940,
+  "bc_optimizer_updates_per_seed": 8400,
+  "original_flexible_transitions": 5241,
+  "augmented_transitions": 10482,
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "validation_interval": 32768,
+  "test_split_used_for_checkpoint_selection": false,
+  "heldout_evaluation": "Same 64 puzzle/start pairs and action seeds as previous fixed and flexible policy evaluations.",
+  "source_sha256": {
+    "experiments/scripts/route_teacher_experiment.py": "ce8541b27a5a0b7203866df818c4d84aab6da0b634da16f22eb6c082d02caf31",
+    "experiments/scripts/switched_mirror_policy_experiment.py": "5a68d4785ff715dff87856793720bf686f92dd3c9f31852fc1d7b21917a6d41c",
+    "experiments/scripts/switched_mirror_augmentation_experiment.py": "17e14b2a383db33b1cc22ec833a24c4c35a997a0a4126814aba3d6d398e1eaa5",
+    "src/optics_env.py": "744fb21c4ba35151d238b3afc4c74f509626e2951f9a6e698e0cdfbd68d28561",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec"
+  },
+  "results": {
+    "fixed_assignment_reference": {
+      "mean_solve_rate": 0.5729166666666666,
+      "mean_invalid_actions": 41.682291666666664
+    },
+    "flexible_no_augmentation": {
+      "mean_solve_rate": 0.5260416666666666,
+      "mean_invalid_actions": 46.302083333333336
+    },
+    "flexible_with_permutation_augmentation": {
+      "mean_solve_rate": 0.6041666666666666,
+      "mean_invalid_actions": 38.25
+    }
+  }
+}

@@ -1,0 +1,10 @@
+condition,seed,episodes,solve_rate,mean_invalid_actions,mean_solve_steps
+canonicalized_checkpoint,0,512,0.765625,25.75,27.285714285714285
+canonicalized_plus_repeat_control,0,512,0.765625,25.75,27.285714285714285
+canonicalized_plus_mirror_augmentation,0,512,0.765625,25.75,27.285714285714285
+canonicalized_checkpoint,1,512,0.890625,11.1875,22.54385964912281
+canonicalized_plus_repeat_control,1,512,0.890625,11.1875,22.54385964912281
+canonicalized_plus_mirror_augmentation,1,512,0.890625,11.1875,22.54385964912281
+canonicalized_checkpoint,2,512,0.859375,15.390625,19.927272727272726
+canonicalized_plus_repeat_control,2,512,0.859375,15.390625,19.927272727272726
+canonicalized_plus_mirror_augmentation,2,512,0.859375,15.390625,19.927272727272726

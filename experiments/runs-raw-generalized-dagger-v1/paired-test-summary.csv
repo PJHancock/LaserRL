@@ -1,0 +1,4 @@
+seed,raw_solve_rate,canonical_solve_rate,raw_invalid_actions,canonical_invalid_actions,raw_solved,canonical_solved,episodes
+0,0.5859375,76.5625,75.53515625,25.75,3,392,512
+1,0.0,89.0625,77.810546875,11.1875,0,456,512
+2,0.0,85.9375,83.646484375,15.390625,0,440,512

@@ -1,0 +1,101 @@
+[
+  {
+    "condition": "one_shot",
+    "seed": 0,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -0.953135694640413,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.6586639317464849,
+    "mean_invalid_actions": 61.265625
+  },
+  {
+    "condition": "one_shot",
+    "seed": 1,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -0.8794017262623592,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.6615600276606848,
+    "mean_invalid_actions": 53.96875
+  },
+  {
+    "condition": "one_shot",
+    "seed": 2,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -0.9590223569811138,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.655780134486375,
+    "mean_invalid_actions": 61.90625
+  },
+  {
+    "condition": "curriculum",
+    "seed": 0,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -0.9881407129861144,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.6630696184851536,
+    "mean_invalid_actions": 64.96875
+  },
+  {
+    "condition": "curriculum",
+    "seed": 1,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -0.9755634997483786,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.656863378777903,
+    "mean_invalid_actions": 63.546875
+  },
+  {
+    "condition": "curriculum",
+    "seed": 2,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -0.9791245833149814,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.6532762825668336,
+    "mean_invalid_actions": 63.921875
+  },
+  {
+    "condition": "route_bc_curriculum",
+    "seed": 0,
+    "episodes": 64,
+    "solve_rate": 0.015625,
+    "mean_return": -0.9475396695828777,
+    "mean_episode_steps": 98.546875,
+    "mean_solve_steps": 7.0,
+    "mean_miss_distance": 0.6564525342325888,
+    "mean_invalid_actions": 77.734375
+  },
+  {
+    "condition": "route_bc_curriculum",
+    "seed": 1,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -1.1392858661283047,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.660053476941976,
+    "mean_invalid_actions": 79.96875
+  },
+  {
+    "condition": "route_bc_curriculum",
+    "seed": 2,
+    "episodes": 64,
+    "solve_rate": 0.0,
+    "mean_return": -1.0052518148680487,
+    "mean_episode_steps": 100.0,
+    "mean_solve_steps": null,
+    "mean_miss_distance": 0.6638118134626433,
+    "mean_invalid_actions": 66.53125
+  }
+]

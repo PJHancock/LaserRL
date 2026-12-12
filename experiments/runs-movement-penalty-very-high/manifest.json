@@ -1,0 +1,98 @@
+{
+  "puzzle": {
+    "name": "two-mirror-no-obstacles",
+    "source": [
+      0.08,
+      0.5
+    ],
+    "source_angle": 0.0,
+    "target": [
+      0.8,
+      0.82
+    ],
+    "target_radius": 0.04,
+    "mirror_length": 0.2,
+    "solution": [
+      [
+        0.3,
+        0.5,
+        0.7853981633974483
+      ],
+      [
+        0.3,
+        0.8,
+        0.8053875069590933
+      ]
+    ],
+    "obstacles": []
+  },
+  "conditions": {
+    "5_very_high": {
+      "translation_cost": 5.0,
+      "rotation_cost": 1.0
+    }
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.1,
+    "success_reward": 10.0,
+    "invalid_cost": 0.1,
+    "max_reflections": 32,
+    "translation_cost": 0.0,
+    "rotation_cost": 0.0
+  },
+  "condition_environments": {
+    "5_very_high": {
+      "max_steps": 100,
+      "gamma": 0.99,
+      "shaping_scale": 1.0,
+      "max_move": 0.05,
+      "max_rotation": 0.2617993877991494,
+      "step_cost": 0.1,
+      "success_reward": 10.0,
+      "invalid_cost": 0.1,
+      "max_reflections": 32,
+      "translation_cost": 5.0,
+      "rotation_cost": 1.0
+    }
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "training_condition": "4_random_position_random_angle",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps_per_model": 262144,
+  "validation_interval": 16384,
+  "banks_from": "experiments/runs-two-mirror-double-steps-cost-01",
+  "source_bank_sha256": "6464e071ca6c415a8389f0207ecbb6b710677df8213ef304f283195726e0bbf2",
+  "bank_sha256": "5062f65ea85ba54e237fbf9490298321ff80c81a1ec3c8f025534913f5f73b30",
+  "penalty_definition": "translation_cost * sum Euclidean center distances + rotation_cost * sum absolute shortest angle changes modulo pi; applied movement only",
+  "checkpoint_selection": "highest validation solve rate, ties use higher mean penalized return, exact ties keep earliest",
+  "source_sha256": {
+    "experiments/scripts/movement_penalty_experiment.py": "a87dc0b22f692069518af8b90a2f978b57c85349510845dbb8f0340d49e81acf",
+    "experiments/scripts/two_mirror_baseline.py": "e4dc691a8980438e7d0df5e32dfefa3da9b4a4de8f73ec933f34549134320f32",
+    "src/optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec"
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  }
+}

@@ -1,0 +1,1282 @@
+[
+  {
+    "layout_index": 0,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 0,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 0,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 0,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 0,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 0,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 0,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 0,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 1,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 2,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 3,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 4,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 5,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 6,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 7,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 8,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 9,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 10,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 11,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 12,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 13,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 14,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 15,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 16,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 17,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 18,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 19,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 20,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 21,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 22,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 23,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 24,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 25,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 26,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 27,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 28,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 29,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 30,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 0,
+    "canonical_transform_id": 0
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 1,
+    "canonical_transform_id": 3
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 2,
+    "canonical_transform_id": 2
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 3,
+    "canonical_transform_id": 1
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 4,
+    "canonical_transform_id": 4
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 5,
+    "canonical_transform_id": 5
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 6,
+    "canonical_transform_id": 6
+  },
+  {
+    "layout_index": 31,
+    "symmetry_id": 7,
+    "canonical_transform_id": 7
+  }
+]

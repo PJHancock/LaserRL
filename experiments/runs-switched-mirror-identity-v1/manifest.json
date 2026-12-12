@@ -1,0 +1,72 @@
+{
+  "format": "switched-mirror-identity-planner-test-v1",
+  "source_run": "experiments/runs-route-teacher-v2",
+  "source_bank_sha256": "87ed848fa19fbb7ee50fe6a5b2df7fb626e9f867d122023b01ad7d252eb58b3e",
+  "source_manifest_sha256": "79347521ed66f21bda6e25fc7d029ac52af4286701eafa739a479aaabf10236d",
+  "episodes": 64,
+  "conditions": {
+    "fixed": "RRT to puzzle.solution in original mirror order",
+    "switched": "RRT to the exact same two witness poses with mirror order reversed"
+  },
+  "paired_design": "Each condition uses the exact same puzzle, random start, environment config, RRT settings, and per-episode RNG seed.",
+  "planner": {
+    "algorithm": "route_teacher_experiment.route_to_witness (bidirectional RRT-Connect)",
+    "max_iterations": 2500,
+    "shortcut_attempts": 200,
+    "shortcut_rule": "accept only collision-free straight joint-pose edges with fewer action states",
+    "environment": {
+      "max_steps": 100,
+      "gamma": 0.99,
+      "shaping_scale": 1.0,
+      "max_move": 0.05,
+      "max_rotation": 0.2617993877991494,
+      "step_cost": 0.01,
+      "success_reward": 10.0,
+      "invalid_cost": 0.01,
+      "max_reflections": 32
+    }
+  },
+  "paired_seed_base": 73501,
+  "source_test_split": "route-teacher-v2 held-out random_start bank",
+  "policy_training": "none; planner-only test",
+  "source_training_budget_per_seed": 262144,
+  "source_route_teacher_conditions": {
+    "ppo": "PPO trained from scratch on random legal starts",
+    "route_bc_ppo": "behavior cloning on collision-free planner routes, then PPO fine-tuning"
+  },
+  "source_sha256": {
+    "experiments/scripts/route_teacher_experiment.py": "ce8541b27a5a0b7203866df818c4d84aab6da0b634da16f22eb6c082d02caf31",
+    "experiments/scripts/switched_mirror_identity_test.py": "89824418d8df39b3f00dc3c5c04a54261e67d4964e036efced4e05dbef3433f7",
+    "src/optics_env.py": "744fb21c4ba35151d238b3afc4c74f509626e2951f9a6e698e0cdfbd68d28561",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec"
+  },
+  "summary": {
+    "paired_episodes": 64,
+    "fixed": {
+      "episodes": 64,
+      "direct_legal": 3,
+      "routes_found": 64,
+      "within_horizon": 64,
+      "replay_solved": 64,
+      "mean_route_length_found": 35.265625,
+      "median_route_length_found": 30.5
+    },
+    "switched": {
+      "episodes": 64,
+      "direct_legal": 3,
+      "routes_found": 64,
+      "within_horizon": 64,
+      "replay_solved": 64,
+      "mean_route_length_found": 38.671875,
+      "median_route_length_found": 39.5
+    },
+    "paired_route_comparison": {
+      "both_found": 64,
+      "switched_shorter": 27,
+      "equal_length": 1,
+      "switched_longer": 36,
+      "mean_switched_minus_fixed_moves": 3.40625,
+      "median_switched_minus_fixed_moves": 10.5
+    }
+  }
+}

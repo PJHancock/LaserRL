@@ -1,0 +1,215 @@
+[
+  {
+    "method": "canonicalized_dagger",
+    "seed": 0,
+    "episodes": 256,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 0,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 1,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 2,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 3,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 4,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 5,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 6,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 0,
+    "symmetry_id": 7,
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_invalid_actions": 35.9375
+  },
+  {
+    "method": "canonicalized_dagger",
+    "seed": 1,
+    "episodes": 256,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 0,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 1,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 2,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 3,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 4,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 5,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 6,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 1,
+    "symmetry_id": 7,
+    "episodes": 32,
+    "solve_rate": 0.71875,
+    "mean_invalid_actions": 28.90625
+  },
+  {
+    "method": "canonicalized_dagger",
+    "seed": 2,
+    "episodes": 256,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 0,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 1,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 2,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 3,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 4,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 5,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 6,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  },
+  {
+    "method": "canonicalized_by_symmetry",
+    "seed": 2,
+    "symmetry_id": 7,
+    "episodes": 32,
+    "solve_rate": 0.75,
+    "mean_invalid_actions": 25.6875
+  }
+]

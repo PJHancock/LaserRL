@@ -1,0 +1,9 @@
+{
+  "steps": 262144,
+  "episodes": 64,
+  "solve_rate": 0.90625,
+  "mean_return": 8.236101719437471,
+  "mean_episode_steps": 21.984375,
+  "mean_solve_steps": 13.913793103448276,
+  "mean_miss_distance": 0.008439265709423636
+}

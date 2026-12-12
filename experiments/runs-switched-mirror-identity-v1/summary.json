@@ -1,0 +1,29 @@
+{
+  "paired_episodes": 64,
+  "fixed": {
+    "episodes": 64,
+    "direct_legal": 3,
+    "routes_found": 64,
+    "within_horizon": 64,
+    "replay_solved": 64,
+    "mean_route_length_found": 35.265625,
+    "median_route_length_found": 30.5
+  },
+  "switched": {
+    "episodes": 64,
+    "direct_legal": 3,
+    "routes_found": 64,
+    "within_horizon": 64,
+    "replay_solved": 64,
+    "mean_route_length_found": 38.671875,
+    "median_route_length_found": 39.5
+  },
+  "paired_route_comparison": {
+    "both_found": 64,
+    "switched_shorter": 27,
+    "equal_length": 1,
+    "switched_longer": 36,
+    "mean_switched_minus_fixed_moves": 3.40625,
+    "median_switched_minus_fixed_moves": 10.5
+  }
+}

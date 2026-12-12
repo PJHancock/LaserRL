@@ -1,0 +1,13 @@
+[
+  {
+    "condition": "dagger_ppo",
+    "seed": 0,
+    "episodes": 64,
+    "solve_rate": 0.484375,
+    "mean_return": 4.280653340794669,
+    "mean_episode_steps": 62.15625,
+    "mean_solve_steps": 21.870967741935484,
+    "mean_miss_distance": 0.2554207053011889,
+    "mean_invalid_actions": 48.3125
+  }
+]

@@ -1,0 +1,4 @@
+round,episodes,replan_attempts,planned_labels,planner_failures,learner_invalid_actions,episode_solves,new_labels,aggregate_labels
+1,16,106,106,0,1336,1,106,9344
+2,16,109,109,0,1336,1,109,9453
+3,16,112,112,0,1443,0,112,9565

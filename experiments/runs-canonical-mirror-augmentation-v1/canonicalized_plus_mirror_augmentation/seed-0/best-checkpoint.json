@@ -1,0 +1,8 @@
+{
+  "steps": 0,
+  "episodes": 192,
+  "solve_rate": 0.7916666666666666,
+  "mean_invalid_actions": 20.375,
+  "mean_solve_steps": 25.63157894736842,
+  "checkpoint": "original selected canonicalized policy"
+}

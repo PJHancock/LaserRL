@@ -1,0 +1,7 @@
+method,seed,episodes,solve_rate,mean_invalid_actions
+baseline_dagger,0,256,0.078125,84.859375
+symmetry_augmented_dagger,0,256,0.078125,84.859375
+baseline_dagger,1,256,0.08984375,87.42578125
+symmetry_augmented_dagger,1,256,0.08984375,87.42578125
+baseline_dagger,2,256,0.09375,86.5390625
+symmetry_augmented_dagger,2,256,0.09375,86.5390625

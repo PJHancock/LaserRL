@@ -1,0 +1,197 @@
+{
+  "seed": 2,
+  "starting_steps": 524288,
+  "additional_steps": 524288,
+  "total_steps": 1048576,
+  "best_before_extension_validation": {
+    "episodes": 32,
+    "solve_rate": 0.625,
+    "mean_return": 5.8834540132310655,
+    "mean_episode_steps": 52.65625,
+    "mean_solve_steps": 24.25,
+    "mean_miss_distance": 0.1831397494982305,
+    "mean_invalid_actions": 39.75
+  },
+  "final_before_extension_validation": {
+    "episodes": 32,
+    "solve_rate": 0.53125,
+    "mean_return": 4.793932549248906,
+    "mean_episode_steps": 58.90625,
+    "mean_solve_steps": 22.647058823529413,
+    "mean_miss_distance": 0.2288782513271757,
+    "mean_invalid_actions": 47.375
+  },
+  "extension_validation": [
+    {
+      "steps": 557056,
+      "episodes": 32,
+      "solve_rate": 0.4375,
+      "mean_return": 3.701395312808343,
+      "mean_episode_steps": 64.78125,
+      "mean_solve_steps": 19.5,
+      "mean_miss_distance": 0.2777826512898721,
+      "mean_invalid_actions": 55.40625
+    },
+    {
+      "steps": 589824,
+      "episodes": 32,
+      "solve_rate": 0.5625,
+      "mean_return": 5.145248834548835,
+      "mean_episode_steps": 58.0,
+      "mean_solve_steps": 25.333333333333332,
+      "mean_miss_distance": 0.21692548868706957,
+      "mean_invalid_actions": 45.0625
+    },
+    {
+      "steps": 622592,
+      "episodes": 32,
+      "solve_rate": 0.625,
+      "mean_return": 5.90279436926806,
+      "mean_episode_steps": 51.84375,
+      "mean_solve_steps": 22.95,
+      "mean_miss_distance": 0.18405805390201263,
+      "mean_invalid_actions": 38.25
+    },
+    {
+      "steps": 655360,
+      "episodes": 32,
+      "solve_rate": 0.5625,
+      "mean_return": 5.173263100925574,
+      "mean_episode_steps": 56.0625,
+      "mean_solve_steps": 21.88888888888889,
+      "mean_miss_distance": 0.2129131177188956,
+      "mean_invalid_actions": 43.875
+    },
+    {
+      "steps": 688128,
+      "episodes": 32,
+      "solve_rate": 0.59375,
+      "mean_return": 5.474664279637497,
+      "mean_episode_steps": 58.40625,
+      "mean_solve_steps": 29.94736842105263,
+      "mean_miss_distance": 0.1982049438389175,
+      "mean_invalid_actions": 44.375
+    },
+    {
+      "steps": 720896,
+      "episodes": 32,
+      "solve_rate": 0.375,
+      "mean_return": 2.9858207176336626,
+      "mean_episode_steps": 69.3125,
+      "mean_solve_steps": 18.166666666666668,
+      "mean_miss_distance": 0.30556943313760077,
+      "mean_invalid_actions": 59.25
+    },
+    {
+      "steps": 753664,
+      "episodes": 32,
+      "solve_rate": 0.5625,
+      "mean_return": 5.1619684569193405,
+      "mean_episode_steps": 57.21875,
+      "mean_solve_steps": 23.944444444444443,
+      "mean_miss_distance": 0.21431376726377555,
+      "mean_invalid_actions": 43.6875
+    },
+    {
+      "steps": 786432,
+      "episodes": 32,
+      "solve_rate": 0.65625,
+      "mean_return": 6.207161827554772,
+      "mean_episode_steps": 53.0625,
+      "mean_solve_steps": 28.476190476190474,
+      "mean_miss_distance": 0.16816638205027556,
+      "mean_invalid_actions": 40.40625
+    },
+    {
+      "steps": 819200,
+      "episodes": 32,
+      "solve_rate": 0.59375,
+      "mean_return": 5.525768626463736,
+      "mean_episode_steps": 55.1875,
+      "mean_solve_steps": 24.526315789473685,
+      "mean_miss_distance": 0.19839185526406738,
+      "mean_invalid_actions": 41.875
+    },
+    {
+      "steps": 851968,
+      "episodes": 32,
+      "solve_rate": 0.5625,
+      "mean_return": 5.220182683400439,
+      "mean_episode_steps": 57.28125,
+      "mean_solve_steps": 24.055555555555557,
+      "mean_miss_distance": 0.1941050862390291,
+      "mean_invalid_actions": 39.4375
+    },
+    {
+      "steps": 884736,
+      "episodes": 32,
+      "solve_rate": 0.75,
+      "mean_return": 7.338354289898856,
+      "mean_episode_steps": 45.125,
+      "mean_solve_steps": 26.833333333333332,
+      "mean_miss_distance": 0.12205257079388351,
+      "mean_invalid_actions": 29.4375
+    },
+    {
+      "steps": 917504,
+      "episodes": 32,
+      "solve_rate": 0.625,
+      "mean_return": 5.875423747965925,
+      "mean_episode_steps": 53.9375,
+      "mean_solve_steps": 26.3,
+      "mean_miss_distance": 0.1826280341461729,
+      "mean_invalid_actions": 40.46875
+    },
+    {
+      "steps": 950272,
+      "episodes": 32,
+      "solve_rate": 0.59375,
+      "mean_return": 5.534820135485607,
+      "mean_episode_steps": 56.84375,
+      "mean_solve_steps": 27.31578947368421,
+      "mean_miss_distance": 0.1729932499395666,
+      "mean_invalid_actions": 42.1875
+    },
+    {
+      "steps": 983040,
+      "episodes": 32,
+      "solve_rate": 0.53125,
+      "mean_return": 4.829311298963387,
+      "mean_episode_steps": 58.03125,
+      "mean_solve_steps": 21.0,
+      "mean_miss_distance": 0.2160511609153952,
+      "mean_invalid_actions": 45.34375
+    },
+    {
+      "steps": 1015808,
+      "episodes": 32,
+      "solve_rate": 0.40625,
+      "mean_return": 3.375233664560942,
+      "mean_episode_steps": 68.875,
+      "mean_solve_steps": 23.384615384615383,
+      "mean_miss_distance": 0.31025522710272213,
+      "mean_invalid_actions": 48.53125
+    },
+    {
+      "steps": 1048576,
+      "episodes": 32,
+      "solve_rate": 0.59375,
+      "mean_return": 5.5864130908679375,
+      "mean_episode_steps": 52.5,
+      "mean_solve_steps": 20.0,
+      "mean_miss_distance": 0.18372062595886773,
+      "mean_invalid_actions": 38.03125
+    },
+    {
+      "steps": 1048576,
+      "episodes": 32,
+      "solve_rate": 0.59375,
+      "mean_return": 5.587416971824288,
+      "mean_episode_steps": 52.5,
+      "mean_solve_steps": 20.0,
+      "mean_miss_distance": 0.18395746387192544,
+      "mean_invalid_actions": 37.8125
+    }
+  ],
+  "seconds": 187.40684312500525
+}

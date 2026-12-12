@@ -1,0 +1,12 @@
+{
+  "condition": "raw_generalized_dagger",
+  "seed": 0,
+  "phase": 1,
+  "phase_steps": 196607,
+  "cumulative_phase_steps": 196607,
+  "environment_steps": 851967,
+  "episodes": 192,
+  "solve_rate": 0.005208333333333333,
+  "mean_invalid_actions": 78.72395833333333,
+  "mean_solve_steps": 60.0
+}

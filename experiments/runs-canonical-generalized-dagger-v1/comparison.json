@@ -1,0 +1,55 @@
+{
+  "initial_dagger_test": [
+    {
+      "method": "initial_dagger",
+      "seed": "0",
+      "episodes": "512",
+      "solve_rate": "0.21875",
+      "mean_invalid_actions": "14.921875",
+      "mean_solve_steps": "49.785714285714285"
+    },
+    {
+      "method": "initial_dagger",
+      "seed": "1",
+      "episodes": "512",
+      "solve_rate": "0.3125",
+      "mean_invalid_actions": "8.359375",
+      "mean_solve_steps": "28.65"
+    },
+    {
+      "method": "initial_dagger",
+      "seed": "2",
+      "episodes": "512",
+      "solve_rate": "0.21875",
+      "mean_invalid_actions": "33.548828125",
+      "mean_solve_steps": "21.285714285714285"
+    }
+  ],
+  "canonicalized_generalized_dagger_test": [
+    {
+      "method": "canonical_generalized_dagger_extended",
+      "seed": "0",
+      "episodes": "512",
+      "solve_rate": "0.765625",
+      "mean_invalid_actions": "25.75",
+      "mean_solve_steps": "27.285714285714285"
+    },
+    {
+      "method": "canonical_generalized_dagger_extended",
+      "seed": "1",
+      "episodes": "512",
+      "solve_rate": "0.890625",
+      "mean_invalid_actions": "11.1875",
+      "mean_solve_steps": "22.54385964912281"
+    },
+    {
+      "method": "canonical_generalized_dagger_extended",
+      "seed": 2,
+      "episodes": 512,
+      "solve_rate": 0.859375,
+      "mean_invalid_actions": 15.390625,
+      "mean_solve_steps": 19.927272727272726
+    }
+  ],
+  "note": "64 independently sampled held-out layouts, each evaluated across all eight board symmetries (512 episodes per seed)."
+}

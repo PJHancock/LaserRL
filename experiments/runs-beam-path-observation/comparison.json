@@ -1,0 +1,15 @@
+{
+  "baseline_run": "experiments/runs-progression/boxes-1-mirrors-1",
+  "baseline_test_mean": 0.790625,
+  "beam_path_test_mean": 0.821875,
+  "mean_paired_difference": 0.03125,
+  "paired_differences_by_seed": {
+    "0": 0.0625,
+    "1": 0.078125,
+    "2": 0.03125,
+    "3": 0.046875,
+    "4": -0.0625
+  },
+  "baseline_seed_count": 5,
+  "beam_path_seed_count": 5
+}

@@ -1,0 +1,113 @@
+{
+  "puzzle": {
+    "name": "two-mirror-no-obstacles",
+    "source": [
+      0.08,
+      0.5
+    ],
+    "source_angle": 0.0,
+    "target": [
+      0.8,
+      0.82
+    ],
+    "target_radius": 0.04,
+    "mirror_length": 0.2,
+    "solution": [
+      [
+        0.3,
+        0.5,
+        0.7853981633974483
+      ],
+      [
+        0.3,
+        0.8,
+        0.8053875069590933
+      ]
+    ],
+    "obstacles": []
+  },
+  "conditions": {
+    "1_fixed_position_fixed_angle": {
+      "position": "fixed",
+      "angle": "fixed"
+    },
+    "2_fixed_position_random_angle": {
+      "position": "fixed",
+      "angle": "random"
+    },
+    "3_random_position_fixed_angle": {
+      "position": "random",
+      "angle": "fixed"
+    },
+    "4_random_position_random_angle": {
+      "position": "random",
+      "angle": "random"
+    }
+  },
+  "fixed_positions": [
+    [
+      0.3,
+      0.5
+    ],
+    [
+      0.3,
+      0.8
+    ]
+  ],
+  "fixed_angles_radians": [
+    0.0,
+    0.0
+  ],
+  "start_sampling": "Independently sample each mirror position and/or angle; reject the entire pair if illegal or already solved.",
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.1,
+    "success_reward": 10.0,
+    "invalid_cost": 0.1,
+    "max_reflections": 32
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps_per_model": 262144,
+  "validation_interval": 16384,
+  "validation_count": 64,
+  "test_count": 128,
+  "common_random_test_count": 128,
+  "bank_seeds": {
+    "validation": "10000 + condition index",
+    "test": "20000 + condition index",
+    "common_random": 30000
+  },
+  "banks_from": "experiments/runs-two-mirror-baseline",
+  "checkpoint_selection": "highest validation solve rate; ties use higher mean return; exact ties keep earliest",
+  "fixed_condition_note": "Validation and test repeat the same training pose; they measure performance on that pose, not generalization.",
+  "bank_sha256": "6464e071ca6c415a8389f0207ecbb6b710677df8213ef304f283195726e0bbf2",
+  "source_sha256": {
+    "two_mirror_baseline.py": "1458577cec72a2b94b97c783e8f1e1f117eb5a0bf75190b7627e9d02f2d08b2b",
+    "optics_env.py": "653c519df72b8bac468f23053ae69193dd90640735349fddc7974154cd6f5474",
+    "optics_experiment.py": "02b66d4796a0feefb2d873353bc29f0a87331aa2817d85445f7bdf24483dd619"
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  }
+}

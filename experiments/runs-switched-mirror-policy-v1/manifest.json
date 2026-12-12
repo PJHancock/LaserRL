@@ -1,0 +1,75 @@
+{
+  "format": "switched-mirror-identity-policy-test-v1",
+  "source_run": "experiments/runs-route-teacher-v2",
+  "source_manifest_sha256": "79347521ed66f21bda6e25fc7d029ac52af4286701eafa739a479aaabf10236d",
+  "source_demonstrations_sha256": "4bcc530a6c9e67db25e9e8b516e40707b0a6229a6caec8d4c388cdef46ea1aa4",
+  "source_test_bank_sha256": "87ed848fa19fbb7ee50fe6a5b2df7fb626e9f867d122023b01ad7d252eb58b3e",
+  "source_fixed_corpus_rebuilt_exactly": true,
+  "training_demonstrations": 256,
+  "fixed_transitions": 8940,
+  "flexible_transitions": 5241,
+  "fixed_mean_route_length": 35.02734375,
+  "flexible_mean_route_length": 20.5859375,
+  "flexible_selected_goal_orders": {
+    "fixed": 132,
+    "switched": 124
+  },
+  "flexible_planner_retries": 0,
+  "fixed_demo_generation_failures": 1,
+  "bc_epochs": 60,
+  "bc_batch_size": 64,
+  "bc_examples_per_epoch_matched_to_fixed_baseline": 8940,
+  "ppo_timesteps_per_seed": 262144,
+  "validation_interval": 32768,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "planner": {
+    "method": "single multi-root goal tree containing original and switched witness assignments",
+    "max_iterations": 2500,
+    "shortcut_attempts": 200,
+    "per_demo_seed_base": 823001
+  },
+  "paired_policy_test": "Saved route-teacher-v2 fixed-assignment best checkpoints and newly trained flexible-assignment policies are evaluated on the exact same 64 held-out puzzles and starts with matched action seeds.",
+  "test_split_not_used_for_checkpoint_selection": true,
+  "source_sha256": {
+    "experiments/scripts/route_teacher_experiment.py": "ce8541b27a5a0b7203866df818c4d84aab6da0b634da16f22eb6c082d02caf31",
+    "experiments/scripts/switched_mirror_identity_multigoal_test.py": "9facc173aefb8deb622313f5b415f840692077458ff6e60432ad89d3e42ff48d",
+    "experiments/scripts/switched_mirror_policy_experiment.py": "5a68d4785ff715dff87856793720bf686f92dd3c9f31852fc1d7b21917a6d41c",
+    "src/optics_env.py": "744fb21c4ba35151d238b3afc4c74f509626e2951f9a6e698e0cdfbd68d28561",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec"
+  },
+  "original_training_budget": 262144,
+  "original_training_seeds": [
+    0,
+    1,
+    2
+  ],
+  "results": {
+    "fixed_mean_solve_rate": 0.5729166666666666,
+    "flexible_mean_solve_rate": 0.5260416666666666,
+    "fixed_mean_invalid_actions": 41.682291666666664,
+    "flexible_mean_invalid_actions": 46.302083333333336
+  }
+}

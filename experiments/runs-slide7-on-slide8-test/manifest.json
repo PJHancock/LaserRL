@@ -1,0 +1,200 @@
+{
+  "purpose": "Re-evaluate existing two-mirror slide-7 checkpoints on the exact slide-8 own-test bank; no retraining.",
+  "test_bank_source": "experiments/runs-controlled-two-mirror-ablations-matched/banks.json: training_duration/262144_steps/test",
+  "test_bank_count": 128,
+  "test_bank_sha256": "11fec0a6515721268307b76e57f65ecb15d12ed9c941f12301f933ba36697d46",
+  "trained_runs": {
+    "131072": "experiments/runs-two-mirror-baseline",
+    "262144": "experiments/runs-two-mirror-double-steps-only"
+  },
+  "conditions": [
+    "1_fixed_position_fixed_angle",
+    "2_fixed_position_random_angle",
+    "3_random_position_fixed_angle",
+    "4_random_position_random_angle"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoint": "best.zip",
+  "action_selection": "deterministic PPO prediction",
+  "environment": {
+    "max_steps": 100,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "gamma": 0.99,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "shaping_scale": 1.0,
+    "invalid_cost": 0.1,
+    "max_reflections": 32,
+    "include_reflection_history": false
+  },
+  "models": [
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/1_fixed_position_fixed_angle/seed-0/best.zip",
+      "sha256": "e44f9b180c32b10b95aa0c95fd4d75d5502faf7e17dc384be23638e02884a3aa"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/1_fixed_position_fixed_angle/seed-1/best.zip",
+      "sha256": "5653a1a4cbf172c0666cb89a6999867811ed3f5ba5c8ba59a22c279412236a70"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/1_fixed_position_fixed_angle/seed-2/best.zip",
+      "sha256": "64324dee845846b27f8e7da928cd56f7e9155aa44b8fb3489e1476581e34a960"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/1_fixed_position_fixed_angle/seed-3/best.zip",
+      "sha256": "57883f61c23583d8afd0886b2a3bfc10b932c74fa97bba9049b74d0319374fc1"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/1_fixed_position_fixed_angle/seed-4/best.zip",
+      "sha256": "0fc96fc8b68c53829f0073991ea947525f713501c7fd1a705e288455be379b2c"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/2_fixed_position_random_angle/seed-0/best.zip",
+      "sha256": "1b02ab31e4e3472b6e240735e88f0143eef9a5af169bbca2e6c0526bd517793b"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/2_fixed_position_random_angle/seed-1/best.zip",
+      "sha256": "ebbcd7257f080729a1a712da59b0c41bd3ac6b9662b3941c239a734edced5f64"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/2_fixed_position_random_angle/seed-2/best.zip",
+      "sha256": "3b730947ef8fc8705449f68f9f43d292fc085fbc4082a3a05949880d20ba4ba2"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/2_fixed_position_random_angle/seed-3/best.zip",
+      "sha256": "17b18338c363228a07383e16f2c754df824b72f78b84deff640625531a982b4c"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/2_fixed_position_random_angle/seed-4/best.zip",
+      "sha256": "6b02fa75c20328315d20089afd986f253301bee16572df5ec257ec10f0826671"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/3_random_position_fixed_angle/seed-0/best.zip",
+      "sha256": "7cadd91639546d385b34c8b2557a512dd0072b8f3506361c79bdc51ce3dfbbb4"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/3_random_position_fixed_angle/seed-1/best.zip",
+      "sha256": "5124e0f150d786ad0d588b432abc4c2c8bf50830b96ccd5866c59dffa1fc1971"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/3_random_position_fixed_angle/seed-2/best.zip",
+      "sha256": "428f393c72cea955a118b30d62217947c1cfb2b8750668abb3d4a15a849b34c8"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/3_random_position_fixed_angle/seed-3/best.zip",
+      "sha256": "32388aad59b2efbe52e4e35811c349d27421b6e960c5d54c8648ac8f6bf61422"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/3_random_position_fixed_angle/seed-4/best.zip",
+      "sha256": "ddfa9883bc2f82c49aa2396117b66e39f748db34f510fcf4d8ef55c564987ec1"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/4_random_position_random_angle/seed-0/best.zip",
+      "sha256": "eb79ff179f1d2744ac14a7a7dc7e0f464811b80f06584898e104d8028ad6df41"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/4_random_position_random_angle/seed-1/best.zip",
+      "sha256": "d2557f9b0b8ce239e4ffe6c66e5ef65644374c368a52d6693e268dc3a1490523"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/4_random_position_random_angle/seed-2/best.zip",
+      "sha256": "35c8e09bd99a3ac934ab920795ead4548a79bd68ed1b586e73aba3e03e0a6a63"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/4_random_position_random_angle/seed-3/best.zip",
+      "sha256": "8a99ee46a8c9c722c2d1dfcbd060b2925d47bdcc47045276f36614d3a34c56a8"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-baseline/4_random_position_random_angle/seed-4/best.zip",
+      "sha256": "29a96ca55c999ebffd553a111eee2ecf88dafee6cd8f190eae70fccfa02d5210"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/1_fixed_position_fixed_angle/seed-0/best.zip",
+      "sha256": "3f2b05e5804493c7b1bb8c066e2db5fb0036f4e66d822a6f7226263e1efc9af2"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/1_fixed_position_fixed_angle/seed-1/best.zip",
+      "sha256": "6bef4a6b53843c071455681917c90a6595bdb34a8126494494025f1965cb42d2"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/1_fixed_position_fixed_angle/seed-2/best.zip",
+      "sha256": "e7ae50ea5f3432530c7166ed333f2bf67d9c793b04c9a31a99c46c369b7e064b"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/1_fixed_position_fixed_angle/seed-3/best.zip",
+      "sha256": "ae1062218ba47556d9e69a544a2a5061d167e29fe568fbc605a0326e6c69f42d"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/1_fixed_position_fixed_angle/seed-4/best.zip",
+      "sha256": "a76793e2c35b551d69256e0f4113ea497d26580010c9525608366cf0cf1a2641"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/2_fixed_position_random_angle/seed-0/best.zip",
+      "sha256": "fe3d7ebcbe872d9f6d2193f6eeb1d1d2e47a04cdfc84cbf9c55bda400cf0f9f1"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/2_fixed_position_random_angle/seed-1/best.zip",
+      "sha256": "562fc200d34d32464b003b184a6e468ffe7a15fd8b30f7b16ad48acd552dc546"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/2_fixed_position_random_angle/seed-2/best.zip",
+      "sha256": "417e22b2b99e88dcf977abbe9a3aa8f849f32d70f7f36d8dda6a48030810255d"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/2_fixed_position_random_angle/seed-3/best.zip",
+      "sha256": "3c8584956f4378f41690bfefec1e98c8485aa4c204523f905dea5a0f3bd90ddc"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/2_fixed_position_random_angle/seed-4/best.zip",
+      "sha256": "3cd26d086bc67fd5e0360351014c137ecedd4d5e7a3a9198eac88fc08e38a76e"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/3_random_position_fixed_angle/seed-0/best.zip",
+      "sha256": "dbe469b27b1ab21a401608af445a3e7fcab6429afb968a84ccbbf89c6421c91a"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/3_random_position_fixed_angle/seed-1/best.zip",
+      "sha256": "95259af98f118e8555b0b4905de7ecec5d032a2b58388c114a9019cced5a2b1d"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/3_random_position_fixed_angle/seed-2/best.zip",
+      "sha256": "e92ef5a1bfd7d6131be2a125bd60f472bf60363c85dfeb0fc76fb304e5a600ad"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/3_random_position_fixed_angle/seed-3/best.zip",
+      "sha256": "e8069357f8b84470edd83bd154f321c610bcb262d08b3ee1eaad612443ebfddb"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/3_random_position_fixed_angle/seed-4/best.zip",
+      "sha256": "6b3c52f927ca7012b6d70aa76e2e2f7068339383ef3a99809ed4e9f41916b58c"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/4_random_position_random_angle/seed-0/best.zip",
+      "sha256": "9771f761b70da3eabc5f84d91ecc7136c9965fcfe5fb6a2c7a98fd7edd5500d4"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/4_random_position_random_angle/seed-1/best.zip",
+      "sha256": "38d75fd320e07ba2ca907310a6e4c469a358274ff0710fc05ce6baa479267942"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/4_random_position_random_angle/seed-2/best.zip",
+      "sha256": "e675470514222ad29529b561d70f8c39212264d092ed9588d0674e105156cd5b"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/4_random_position_random_angle/seed-3/best.zip",
+      "sha256": "118381e15092d5a792d50cb63121c5d3941897968a153eb01ee311566c456948"
+    },
+    {
+      "checkpoint": "experiments/runs-two-mirror-double-steps-only/4_random_position_random_angle/seed-4/best.zip",
+      "sha256": "7dc35278aa6cefdf3fe3218b2a5cc1cbdfe93f9dce100ae83a9d63b0e429f512"
+    }
+  ],
+  "single_mirror_note": "Single-mirror policies were not evaluated: their observation/action spaces do not match this two-mirror bank."
+}

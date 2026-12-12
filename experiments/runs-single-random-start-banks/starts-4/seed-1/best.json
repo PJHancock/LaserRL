@@ -1,0 +1,9 @@
+{
+  "environment_steps": 32768,
+  "episodes": 16,
+  "solve_rate": 0.9375,
+  "mean_return": 9.463992842601403,
+  "mean_episode_steps": 13.5625,
+  "mean_solve_steps": 7.8,
+  "mean_miss_distance": 0.017499999999999998
+}

@@ -1,0 +1,54 @@
+{
+  "format": "route-teacher-bc-ppo-v1",
+  "task": "randomized certified scenes requiring both mirrors",
+  "conditions": {
+    "ppo": "PPO trained from scratch on random legal starts",
+    "route_bc_ppo": "behavior cloning on collision-free planner routes, then PPO fine-tuning"
+  },
+  "teacher": "RRT-Connect in joint mirror pose space; verified witness is goal; all discrete intermediate poses checked with env.validate_poses",
+  "planner_demo_count": 256,
+  "planner_demo_failures": 1,
+  "demonstration_steps": 8940,
+  "demo_route_steps_mean": 35.02734375,
+  "behavior_cloning_epochs": 60,
+  "training_budget_per_model": 262144,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "validation_count": 32,
+  "test_count": 64,
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "source_sha256": {
+    "experiments/scripts/route_teacher_experiment.py": "709e950dfcbc33ee337824daccb451ab5903a70f264bcbd8933db3b1a14fca38",
+    "experiments/scripts/required_two_mirror_test.py": "21e7b9d36ab2ea977a739f06d8b1ae4d859faaf7a14676037d315ad9985645c1",
+    "src/optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "src/optics_experiment.py": "472510ba8e255e2f4c744801164edc25d77dea47cfe9f3a3322a46aafeae3443"
+  },
+  "test_note": "New held-out barrier layouts, one random legal start per layout; same banks for both policies."
+}

@@ -1,0 +1,98 @@
+{
+  "format": "switched-mirror-identity-multigoal-test-v1",
+  "source_run": "experiments/runs-route-teacher-v2",
+  "source_bank_sha256": "87ed848fa19fbb7ee50fe6a5b2df7fb626e9f867d122023b01ad7d252eb58b3e",
+  "source_manifest_sha256": "79347521ed66f21bda6e25fc7d029ac52af4286701eafa739a479aaabf10236d",
+  "episodes": 64,
+  "conditions": {
+    "fixed": "single-goal RRT to saved witness in original mirror order",
+    "switched": "single-goal RRT to the same witness poses in reversed order",
+    "flexible": "one multi-root RRT goal tree containing both witness permutations"
+  },
+  "paired_design": "Each condition uses the exact same puzzle, random start, environment config, RRT iteration limit, shortcut rule, and per-episode RNG seed.",
+  "planner": {
+    "algorithm": "bidirectional RRT-Connect with 15% goal bias",
+    "max_iterations": 2500,
+    "shortcut_attempts": 200,
+    "environment": {
+      "max_steps": 100,
+      "gamma": 0.99,
+      "shaping_scale": 1.0,
+      "max_move": 0.05,
+      "max_rotation": 0.2617993877991494,
+      "step_cost": 0.01,
+      "success_reward": 10.0,
+      "invalid_cost": 0.01,
+      "max_reflections": 32
+    }
+  },
+  "paired_seed_base": 73501,
+  "source_test_split": "route-teacher-v2 held-out random_start bank",
+  "policy_training": "none; planner-only test",
+  "source_training_budget_per_seed": 262144,
+  "source_sha256": {
+    "experiments/scripts/route_teacher_experiment.py": "ce8541b27a5a0b7203866df818c4d84aab6da0b634da16f22eb6c082d02caf31",
+    "experiments/scripts/switched_mirror_identity_multigoal_test.py": "9facc173aefb8deb622313f5b415f840692077458ff6e60432ad89d3e42ff48d",
+    "src/optics_env.py": "744fb21c4ba35151d238b3afc4c74f509626e2951f9a6e698e0cdfbd68d28561",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec"
+  },
+  "summary": {
+    "fixed": {
+      "episodes": 64,
+      "direct_legal": 3,
+      "routes_found": 64,
+      "within_horizon": 64,
+      "replay_solved": 64,
+      "mean_route_length_found": 35.265625,
+      "median_route_length_found": 30.5
+    },
+    "switched": {
+      "episodes": 64,
+      "direct_legal": 3,
+      "routes_found": 64,
+      "within_horizon": 64,
+      "replay_solved": 64,
+      "mean_route_length_found": 38.671875,
+      "median_route_length_found": 39.5
+    },
+    "flexible": {
+      "episodes": 64,
+      "direct_legal": 6,
+      "routes_found": 64,
+      "within_horizon": 64,
+      "replay_solved": 64,
+      "mean_route_length_found": 19.125,
+      "median_route_length_found": 18.0
+    },
+    "paired_comparisons": {
+      "switched_vs_fixed": {
+        "both_found": 64,
+        "b_shorter": 27,
+        "equal": 1,
+        "b_longer": 36,
+        "mean_b_minus_a_moves": 3.40625,
+        "median_b_minus_a_moves": 10.5
+      },
+      "flexible_vs_fixed": {
+        "both_found": 64,
+        "b_shorter": 41,
+        "equal": 13,
+        "b_longer": 10,
+        "mean_b_minus_a_moves": -16.140625,
+        "median_b_minus_a_moves": -4.0
+      },
+      "flexible_vs_switched": {
+        "both_found": 64,
+        "b_shorter": 40,
+        "equal": 14,
+        "b_longer": 10,
+        "mean_b_minus_a_moves": -19.546875,
+        "median_b_minus_a_moves": -11.0
+      }
+    },
+    "flexible_goal_orders": {
+      "fixed": 36,
+      "switched": 28
+    }
+  }
+}

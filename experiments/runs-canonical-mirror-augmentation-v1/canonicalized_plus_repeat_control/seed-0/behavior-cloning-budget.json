@@ -1,0 +1,7 @@
+{
+  "source_correction_transitions": 243,
+  "training_examples_per_epoch": 486,
+  "epochs": 15,
+  "optimizer_updates": 120,
+  "mirror_permutation_augmentation": false
+}

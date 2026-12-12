@@ -1,0 +1,16 @@
+{
+  "augmented_vs_fixed": {
+    "paired_episodes": 192,
+    "both_solved": 74,
+    "a_only": 36,
+    "b_only": 42,
+    "neither_solved": 40
+  },
+  "augmented_vs_flexible_no_augmentation": {
+    "paired_episodes": 192,
+    "both_solved": 77,
+    "a_only": 24,
+    "b_only": 39,
+    "neither_solved": 52
+  }
+}

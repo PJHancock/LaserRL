@@ -1,0 +1,4 @@
+method,seed,episodes,solve_rate,mean_invalid_actions,mean_solve_steps
+canonical_generalized_dagger_extended,0,512,0.765625,25.75,27.285714285714285
+canonical_generalized_dagger_extended,1,512,0.890625,11.1875,22.54385964912281
+canonical_generalized_dagger_extended,2,512,0.859375,15.390625,19.927272727272726

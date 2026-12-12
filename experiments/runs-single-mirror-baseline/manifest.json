@@ -1,0 +1,98 @@
+{
+  "puzzle": {
+    "name": "single-mirror-no-obstacles",
+    "source": [
+      0.08,
+      0.5
+    ],
+    "source_angle": 0.0,
+    "target": [
+      0.8,
+      0.82
+    ],
+    "target_radius": 0.04,
+    "mirror_length": 0.2,
+    "solution": [
+      [
+        0.55,
+        0.5,
+        0.4537966670444017
+      ]
+    ],
+    "obstacles": []
+  },
+  "conditions": {
+    "1_fixed_position_fixed_angle": {
+      "position": "fixed",
+      "angle": "fixed"
+    },
+    "2_fixed_position_random_angle": {
+      "position": "fixed",
+      "angle": "random"
+    },
+    "3_random_position_fixed_angle": {
+      "position": "random",
+      "angle": "fixed"
+    },
+    "4_random_position_random_angle": {
+      "position": "random",
+      "angle": "random"
+    }
+  },
+  "fixed_position": [
+    0.55,
+    0.5
+  ],
+  "fixed_angle_radians": 0.0,
+  "start_sampling": "Uniform board positions and/or angles in [0, pi), rejecting illegal and solved starts.",
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.1,
+    "max_reflections": 32
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps_per_model": 131072,
+  "validation_interval": 16384,
+  "validation_count": 64,
+  "test_count": 128,
+  "common_random_test_count": 128,
+  "bank_seeds": {
+    "validation": "10000 + condition index",
+    "test": "20000 + condition index",
+    "common_random": 30000
+  },
+  "checkpoint_selection": "highest validation solve rate; ties use higher mean return; exact ties keep earliest",
+  "fixed_condition_note": "Validation and test repeat the same training pose; they measure performance on that pose, not generalization.",
+  "bank_sha256": "b9681f3d8943e425de4fc1a81cf1597325323b60c4b51e69c1579d0c9a667487",
+  "source_sha256": {
+    "single_mirror_baseline.py": "3d541e932b64005723e0ae5c7ac5e727774848b721f25ef2e8c02c31d86bb8d3",
+    "optics_env.py": "653c519df72b8bac468f23053ae69193dd90640735349fddc7974154cd6f5474",
+    "optics_experiment.py": "02b66d4796a0feefb2d873353bc29f0a87331aa2817d85445f7bdf24483dd619"
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  }
+}

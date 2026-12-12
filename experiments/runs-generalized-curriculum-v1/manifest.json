@@ -1,0 +1,79 @@
+{
+  "format": "generalized-two-mirror-curriculum-v1",
+  "task": "2 mirrors, one randomized rectangular barrier, randomized edge source/heading and target",
+  "conditions": {
+    "one_shot": "PPO trained from the start on random layouts and random legal poses",
+    "curriculum": "PPO stages fixed endpoints/near starts, randomized endpoints/near starts, then randomized endpoints/random starts",
+    "route_bc_curriculum": "RRT route demonstrations for BC initialization followed by the same PPO curriculum"
+  },
+  "curriculum_stages": [
+    {
+      "name": "fixed_near",
+      "start_fraction": 0.0
+    },
+    {
+      "name": "random_endpoints_near",
+      "start_fraction": 0.33
+    },
+    {
+      "name": "random_endpoints_random",
+      "start_fraction": 0.66
+    }
+  ],
+  "one_bounce_certificate": "For every possible legal first mirror on the initial source ray before the barrier, the ray from that point to the highest point of the target circle crosses the barrier left face below the barrier top. Direct path is intercepted by the same barrier. Every accepted layout also has an env-validated two-reflection witness.",
+  "generator_screening": {
+    "fixed_layout_attempts": 249,
+    "random_layout_attempts": 202,
+    "layouts_rejected": 259
+  },
+  "demonstrations": 96,
+  "demonstration_steps": 2088,
+  "mean_teacher_route_steps": 22.364583333333332,
+  "budgets": {
+    "ppo_steps_per_condition_seed": 262144,
+    "seeds": [
+      0,
+      1,
+      2
+    ]
+  },
+  "evaluation_banks": {
+    "validation_fixed_near": 24,
+    "validation_randomized_near": 24,
+    "test_randomized_random": 64
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "source_sha256": {
+    "experiments/scripts/generalized_scene_generator.py": "b949a4691097cd01cb97e540133c7638b0753f5071cd1838d107ae66718e5ba7",
+    "experiments/scripts/generalized_curriculum_experiment.py": "0ccd6ad0bca288492dd2e4eff9c4053232bf52ae45019be60c826985222f1317",
+    "experiments/scripts/route_teacher_experiment.py": "627b35e3a68a47db6e299c64e79242b82d911e66de7a7dff38932413c22d3a13",
+    "src/optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "src/optics_generation.py": "6f81a1abab559a46b4148c11370ee97e2aa22bd0e73b53ab4255a185f22201f3",
+    "src/optics_experiment.py": "472510ba8e255e2f4c744801164edc25d77dea47cfe9f3a3322a46aafeae3443"
+  },
+  "banks_sha256": "53d81cb2ed2c018fd931f961fd7fd069471d9f398a92693edad45f418923f933"
+}

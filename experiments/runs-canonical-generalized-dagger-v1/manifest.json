@@ -1,0 +1,80 @@
+{
+  "format": "canonical-generalized-dagger-v1",
+  "task": "two mirrors, independently randomized source/goal positions and certified barrier geometry; all D4 orientations",
+  "initial_checkpoint_run": "experiments/runs-route-teacher-dagger-v2",
+  "training": "continue from narrow-family route DAgger checkpoint; collect generalized learner-state RRT corrections in canonical coordinates; PPO on freshly randomized certified layouts and legal random starts",
+  "canonical_frame": "source enters from left and travels east; single barrier is attached to top wall",
+  "generator_certificate": "barrier excludes direct/one-reflection routes and accepted layouts have an environment-validated two-mirror witness",
+  "additional_steps_per_seed": 524288,
+  "dagger_rounds": 3,
+  "episodes_per_round": 12,
+  "label_stride": 16,
+  "correction_epochs": 15,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "validation_base_layouts": 24,
+  "test_base_layouts": 64,
+  "symmetries_per_layout": 8,
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "source_sha256": {
+    "experiments/scripts/canonicalized_generalized_dagger.py": "e040c8d26ebb8aeb054b48955faa5d6bb2119c59e6c2c593d077bb9e0605a784",
+    "experiments/scripts/canonicalized_generalized_extend.py": "ba0fba50334564f4d5610062a48a3708ea504b84258f90fec2a237b0e5e6a6ed",
+    "experiments/scripts/canonicalized_generalized_report.py": "22e58db651bb35fca4495888150a6b3d1552c56a623212da3a056ec20b7771f9",
+    "experiments/scripts/generalized_scene_generator.py": "b949a4691097cd01cb97e540133c7638b0753f5071cd1838d107ae66718e5ba7",
+    "experiments/scripts/route_teacher_experiment.py": "ce8541b27a5a0b7203866df818c4d84aab6da0b634da16f22eb6c082d02caf31",
+    "experiments/scripts/route_teacher_symmetry_experiment.py": "70259ba634d0bd5a9ce39f800b7e8cd607041b3a553c890f6b4e6751370ac082",
+    "src/symmetry.py": "9772822dfd4ef08416e3b30b96c53679bfc91d2fd5f86f3c10f014d4e4898306",
+    "src/optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec",
+    "src/policy_viewer.py": "dee37d5affae9e9c728624b190e9b0dc775cee851ed8d1c50aef1580e3967fc4"
+  },
+  "generator_rejections": {
+    "validation": 33,
+    "test": 63
+  },
+  "conditions": {
+    "initial_dagger": "narrow-family route-teacher DAgger checkpoint before generalized fine-tuning",
+    "canonical_generalized_dagger": "canonicalized generalized DAgger and PPO policy"
+  },
+  "extension_steps_per_seed": 524288,
+  "extension_steps_by_seed": {
+    "0": 524288,
+    "1": 524288,
+    "2": 1048576
+  },
+  "checkpoint_selection": "Highest solve rate on the separate 24-base-layout validation bank; held-out test bank never selects checkpoints.",
+  "ppo_steps_per_seed": {
+    "initial_generalized_phase": 524288,
+    "continuation_1": 524288,
+    "continuation_2": {
+      "seed-2": 524288
+    }
+  }
+}

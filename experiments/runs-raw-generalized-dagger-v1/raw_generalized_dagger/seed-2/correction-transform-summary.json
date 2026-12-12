@@ -1,0 +1,14 @@
+{
+  "labels": 222,
+  "counts_by_transform": [
+    29,
+    29,
+    29,
+    29,
+    27,
+    27,
+    26,
+    26
+  ],
+  "note": "Each canonical teacher state/action is represented once, under a balanced D4 world transform."
+}

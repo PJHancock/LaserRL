@@ -1,0 +1,65 @@
+{
+  "format": "curriculum-study-v1",
+  "levels": {
+    "1": "one_reflection",
+    "2": "two_reflection_witness",
+    "3": "two_reflections_required"
+  },
+  "level_definitions": {
+    "1": "one-reflection witness; direct beam is verified not to solve",
+    "2": "two-reflection witness from the randomized scene generator; minimum count is not certified",
+    "3": "geometrically certified scene requiring both mirrors"
+  },
+  "conditions": {
+    "one_shot": "from step zero, sample levels 1/2/3 with probabilities .25/.25/.50; random legal starts",
+    "curriculum": "0-65536 level 1; 65536-131072 level 2; final phase mixture .25/.25/.50; random legal starts",
+    "curriculum_witness_potential": "same task schedule plus potential shaping toward the verified witness"
+  },
+  "heuristic": "Phi=-sum(position_error + 0.05*shortest_angle_error) over required witness mirrors; add gamma*Phi(next)-Phi(current); terminal Phi=0; witness excluded from observation",
+  "training_budget_per_model": 262144,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "stage_boundaries": [
+    65536,
+    131072
+  ],
+  "validation_count_per_level": 32,
+  "test_count_per_level": 64,
+  "selection": "checkpoints retained every evaluation interval; final checkpoint reported alongside stage checkpoints",
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  },
+  "source_sha256": {
+    "curriculum_experiment.py": "237215b84bfc29f0c347a2145e34dd3ba8835d819b4a55a85b21065e5d8e34a4",
+    "optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "optics_generation.py": "6f81a1abab559a46b4148c11370ee97e2aa22bd0e73b53ab4255a185f22201f3",
+    "required_two_mirror_test.py": "87e6ba6d202a68da376784d83f003244081052144427a2dd8c65c9dfee6744d4",
+    "optics_experiment.py": "02b66d4796a0feefb2d873353bc29f0a87331aa2817d85445f7bdf24483dd619"
+  },
+  "test_note": "Fresh layout seeds, but one policy rollout per test scene; interpret small differences cautiously."
+}

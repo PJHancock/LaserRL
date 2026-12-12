@@ -1,0 +1,16 @@
+{
+  "steps": 245760,
+  "episodes": 64,
+  "solve_rate": 0.890625,
+  "mean_return": 6.066699943104167,
+  "mean_episode_steps": 17.671875,
+  "mean_solve_steps": 7.56140350877193,
+  "mean_translation": 0.47029117142027066,
+  "mean_rotation_radians": 1.646881047352714,
+  "mean_translation_solved": 0.5075673199707835,
+  "mean_rotation_radians_solved": 1.7824663936233383,
+  "mean_final_displacement": 0.4491930558857954,
+  "mean_final_angle_change_radians": 1.4546580654653822,
+  "mean_invalid_actions": 12.828125,
+  "mean_miss_distance": 0.02663078432165202
+}

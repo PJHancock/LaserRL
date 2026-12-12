@@ -1,0 +1,46 @@
+{
+  "format": "canonicalized-generalized-dagger-mirror-permutation-finetune-v1",
+  "source_run": "experiments/runs-canonical-generalized-dagger-v1",
+  "source_manifest_sha256": "e32cbe4e010c375c1d92bcd77070cfe6252d8bb9896732b99ea0f99776eb03ac",
+  "source_test_bank_sha256": "327d2454bec205ab4aa9b393e1288cd4a11024568aaf17ef16ef5cf97752ec3d",
+  "intervention": "canonical-frame DAgger correction observations and action triplets are mirror-slot swapped together for BC",
+  "control": "same corrections, duplicated to match BC sample/update count; no slot swap",
+  "starting_checkpoint": "same selected canonicalized generalized DAgger checkpoint for each seed in both arms",
+  "dagger_correction_rounds": 3,
+  "correction_epochs": 15,
+  "bc_budget": "both arms process every correction row twice per epoch; augmented arm sees each original and swapped row once",
+  "ppo_steps_per_seed_and_arm": 524288,
+  "ppo_validation_interval": 32768,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "checkpoint_selection": "highest solve rate on the existing 24-layout validation bank; test bank not used for selection",
+  "heldout_test": "same 64 base layouts under eight symmetries (512 episodes per seed)",
+  "source_sha256": {
+    "experiments/scripts/canonicalized_generalized_dagger.py": "e040c8d26ebb8aeb054b48955faa5d6bb2119c59e6c2c593d077bb9e0605a784",
+    "experiments/scripts/canonicalized_mirror_permutation_finetune.py": "50ff9c5ca6b0f39ef28725ce0e8c0b4294aac880972967177f4182cd571fa983",
+    "src/symmetry.py": "9772822dfd4ef08416e3b30b96c53679bfc91d2fd5f86f3c10f014d4e4898306",
+    "src/optics_env.py": "744fb21c4ba35151d238b3afc4c74f509626e2951f9a6e698e0cdfbd68d28561"
+  }
+}

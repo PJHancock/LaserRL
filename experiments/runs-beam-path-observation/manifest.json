@@ -1,0 +1,58 @@
+{
+  "format": "beam-path-observation-ablation-v1",
+  "condition": "one box, one mirror, fresh box layout each episode; source and goal fixed as in the original progression run",
+  "observation": {
+    "base": "existing normalized source, target, mirror, obstacle, and remaining-time vector",
+    "beam_path": "first 8 traced segments; each has start/end xy, active mask, and one-hot endpoint type (mirror, target, obstacle, or boundary/reflection limit); final overflow flag",
+    "reward_unchanged": true
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.01,
+    "max_reflections": 32
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps_per_model": 131072,
+  "validation_interval": 16384,
+  "validation_count": 32,
+  "test_count": 128,
+  "split_sha256": "c172e7fcd39bc797c93c21955b9e41091c15105834be1519907ccccb31fcaaf4",
+  "prior_baseline": {
+    "run": "experiments/runs-progression/boxes-1-mirrors-1",
+    "reported_mean_test_solve_rate_percent": 79.1,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "source_sha256": {
+    "experiments/scripts/beam_path_observation_experiment.py": "42ad50062ba93625bf8e1adc7a16d1ec52a6ba8b057124e2cd4039387d83b32a",
+    "experiments/scripts/_project.py": "f9e027ffc02077311a64f850bc1494624aa88b10d948fb058a4188a407bcd47e",
+    "src/optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "src/optics_generation.py": "6f81a1abab559a46b4148c11370ee97e2aa22bd0e73b53ab4255a185f22201f3",
+    "src/optics_experiment.py": "472510ba8e255e2f4c744801164edc25d77dea47cfe9f3a3322a46aafeae3443"
+  }
+}

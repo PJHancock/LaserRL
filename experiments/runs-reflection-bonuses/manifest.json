@@ -1,0 +1,150 @@
+{
+  "puzzle": {
+    "name": "two-mirror-no-obstacles",
+    "source": [
+      0.08,
+      0.5
+    ],
+    "source_angle": 0.0,
+    "target": [
+      0.8,
+      0.82
+    ],
+    "target_radius": 0.04,
+    "mirror_length": 0.2,
+    "solution": [
+      [
+        0.3,
+        0.5,
+        0.7853981633974483
+      ],
+      [
+        0.3,
+        0.8,
+        0.8053875069590933
+      ]
+    ],
+    "obstacles": []
+  },
+  "conditions": {
+    "0_control": {
+      "reflection_bonus": 0.0
+    },
+    "1_bonus_0_1": {
+      "reflection_bonus": 0.1
+    },
+    "2_bonus_0_5": {
+      "reflection_bonus": 0.5
+    },
+    "3_bonus_1_0": {
+      "reflection_bonus": 1.0
+    }
+  },
+  "environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.1,
+    "success_reward": 10.0,
+    "invalid_cost": 0.1,
+    "max_reflections": 32,
+    "translation_cost": 2.0,
+    "rotation_cost": 0.4
+  },
+  "condition_environments": {
+    "0_control": {
+      "max_steps": 100,
+      "gamma": 0.99,
+      "shaping_scale": 1.0,
+      "max_move": 0.05,
+      "max_rotation": 0.2617993877991494,
+      "step_cost": 0.1,
+      "success_reward": 10.0,
+      "invalid_cost": 0.1,
+      "max_reflections": 32,
+      "translation_cost": 2.0,
+      "rotation_cost": 0.4,
+      "reflection_bonus": 0.0
+    },
+    "1_bonus_0_1": {
+      "max_steps": 100,
+      "gamma": 0.99,
+      "shaping_scale": 1.0,
+      "max_move": 0.05,
+      "max_rotation": 0.2617993877991494,
+      "step_cost": 0.1,
+      "success_reward": 10.0,
+      "invalid_cost": 0.1,
+      "max_reflections": 32,
+      "translation_cost": 2.0,
+      "rotation_cost": 0.4,
+      "reflection_bonus": 0.1
+    },
+    "2_bonus_0_5": {
+      "max_steps": 100,
+      "gamma": 0.99,
+      "shaping_scale": 1.0,
+      "max_move": 0.05,
+      "max_rotation": 0.2617993877991494,
+      "step_cost": 0.1,
+      "success_reward": 10.0,
+      "invalid_cost": 0.1,
+      "max_reflections": 32,
+      "translation_cost": 2.0,
+      "rotation_cost": 0.4,
+      "reflection_bonus": 0.5
+    },
+    "3_bonus_1_0": {
+      "max_steps": 100,
+      "gamma": 0.99,
+      "shaping_scale": 1.0,
+      "max_move": 0.05,
+      "max_rotation": 0.2617993877991494,
+      "step_cost": 0.1,
+      "success_reward": 10.0,
+      "invalid_cost": 0.1,
+      "max_reflections": 32,
+      "translation_cost": 2.0,
+      "rotation_cost": 0.4,
+      "reflection_bonus": 1.0
+    }
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "training_condition": "4_random_position_random_angle",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps_per_model": 262144,
+  "validation_interval": 16384,
+  "banks_from": "experiments/runs-movement-penalties",
+  "source_bank_sha256": "a633248764d7aa499e978abd3eee25b1b4e30410ef0543614d6ab30280cefa97",
+  "bank_sha256": "f3417f4cfa04e114686f2ddecba4f5b5e8ca940af0b61103c37d658362ab1c9f",
+  "bonus_definition": "Each distinct mirror earns its bonus once per episode when it first reflects the beam after an action; the bonus history is included in observations for bonus models.",
+  "control_source": "experiments/runs-movement-penalties/4_high",
+  "checkpoint_selection": "highest validation solve rate, ties use higher mean penalized return, exact ties keep earliest",
+  "source_sha256": {
+    "reflection_bonus_experiment.py": "b9f0529d3c6bbccf80d6e55e4868151853dd226721293bfb609b6458acd5c19e",
+    "two_mirror_baseline.py": "1458577cec72a2b94b97c783e8f1e1f117eb5a0bf75190b7627e9d02f2d08b2b",
+    "optics_env.py": "a204e306cf49dee3774bb5c0dcbc286528b544c1786855815bd3d23a1fa02375",
+    "optics_experiment.py": "02b66d4796a0feefb2d873353bc29f0a87331aa2817d85445f7bdf24483dd619"
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  }
+}

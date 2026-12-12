@@ -1,0 +1,8 @@
+{
+  "epochs": 60,
+  "reference_examples_per_epoch": 8940,
+  "optimizer_updates": 8400,
+  "examples_processed": 536400,
+  "unique_flexible_transitions": 5241,
+  "effective_reuse_ratio": 102.3468803663423
+}

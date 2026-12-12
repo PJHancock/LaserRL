@@ -1,0 +1,9 @@
+{
+  "epochs": 60,
+  "sample_slots_per_epoch": 8940,
+  "optimizer_updates": 8400,
+  "examples_processed": 536400,
+  "unique_augmented_transitions": 10482,
+  "mean_exposure_per_augmented_transition": 51.17344018317115,
+  "sampling": "one random permutation subset of 8,940 transitions per epoch; no replacement within an epoch"
+}

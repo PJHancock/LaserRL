@@ -1,0 +1,331 @@
+{
+  "format": "controlled-two-mirror-independent-ablations-v1",
+  "puzzle": {
+    "name": "controlled-two-mirror-no-obstacles",
+    "source": [
+      0.08,
+      0.5
+    ],
+    "source_angle": 0.0,
+    "target": [
+      0.8,
+      0.82
+    ],
+    "target_radius": 0.04,
+    "mirror_length": 0.2,
+    "solution": [
+      [
+        0.3,
+        0.5,
+        0.7853981633974483
+      ],
+      [
+        0.3,
+        0.8,
+        0.8053875069590933
+      ]
+    ],
+    "obstacles": []
+  },
+  "studies": {
+    "reflection_bonus": {
+      "variable": "distinct_mirror_reflection_bonus",
+      "conditions": {
+        "control": {
+          "reflection_bonus": 0.0
+        },
+        "bonus_0_1": {
+          "reflection_bonus": 0.1
+        },
+        "bonus_0_5": {
+          "reflection_bonus": 0.5
+        },
+        "bonus_1_0": {
+          "reflection_bonus": 1.0
+        }
+      },
+      "condition_environments": {
+        "control": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        },
+        "bonus_0_1": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.1,
+          "include_reflection_history": true
+        },
+        "bonus_0_5": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.5,
+          "include_reflection_history": true
+        },
+        "bonus_1_0": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 1.0,
+          "include_reflection_history": true
+        }
+      }
+    },
+    "step_cost": {
+      "variable": "per_step_penalty",
+      "conditions": {
+        "control_0_01": {
+          "step_cost": 0.01
+        },
+        "higher_0_1": {
+          "step_cost": 0.1
+        }
+      },
+      "condition_environments": {
+        "control_0_01": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        },
+        "higher_0_1": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.1,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        }
+      }
+    },
+    "endpoint_randomization": {
+      "variable": "training_endpoint_distribution",
+      "conditions": {
+        "fixed_source_fixed_goal": {
+          "source": "fixed",
+          "goal": "fixed"
+        },
+        "fixed_source_random_goal": {
+          "source": "fixed",
+          "goal": "random"
+        },
+        "random_source_fixed_goal": {
+          "source": "random",
+          "goal": "fixed"
+        },
+        "random_source_random_goal": {
+          "source": "random",
+          "goal": "random"
+        }
+      },
+      "condition_environments": {
+        "fixed_source_fixed_goal": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        },
+        "fixed_source_random_goal": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        },
+        "random_source_fixed_goal": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        },
+        "random_source_random_goal": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        }
+      }
+    },
+    "training_duration": {
+      "variable": "training_budget",
+      "conditions": {
+        "131072_steps": {
+          "timesteps": 131072
+        },
+        "262144_steps": {
+          "timesteps": 262144
+        }
+      },
+      "condition_environments": {
+        "131072_steps": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        },
+        "262144_steps": {
+          "max_steps": 100,
+          "gamma": 0.99,
+          "shaping_scale": 1.0,
+          "max_move": 0.05,
+          "max_rotation": 0.2617993877991494,
+          "step_cost": 0.01,
+          "success_reward": 10.0,
+          "invalid_cost": 0.1,
+          "max_reflections": 32,
+          "translation_cost": 0.0,
+          "rotation_cost": 0.0,
+          "reflection_bonus": 0.0,
+          "include_reflection_history": true
+        }
+      }
+    }
+  },
+  "common_environment": {
+    "max_steps": 100,
+    "gamma": 0.99,
+    "shaping_scale": 1.0,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "invalid_cost": 0.1,
+    "max_reflections": 32,
+    "translation_cost": 0.0,
+    "rotation_cost": 0.0,
+    "reflection_bonus": 0.0,
+    "include_reflection_history": true
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "training_start_distribution": "uniformly sampled legal unsolved joint poses for both mirrors",
+  "observation_note": "Per-mirror first-reflection history bits are included in every condition so the reflection-bonus ablation keeps identical policy input dimensions.",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "timesteps_per_model": 262144,
+  "validation_interval": 16384,
+  "validation_count": 64,
+  "test_count": 128,
+  "models_are_fresh_per_study_and_condition": true,
+  "checkpoint_selection": "highest validation solve rate; ties use higher validation mean return; exact ties keep earliest",
+  "source_sha256": {
+    "experiments/scripts/controlled_ablation_suite.py": "2f594a412018efd2546f825be9b32bb10c27966b6bd1762c578e1f6f4a16267c",
+    "src/optics_env.py": "744fb21c4ba35151d238b3afc4c74f509626e2951f9a6e698e0cdfbd68d28561",
+    "src/optics_generation.py": "6f81a1abab559a46b4148c11370ee97e2aa22bd0e73b53ab4255a185f22201f3",
+    "src/optics_experiment.py": "f73c4f44f775aeaa1b5c65fcb9207782a3b377dcca90cdfdcc5ca8a3c8be19ec"
+  },
+  "bank_sha256": "34c6a53b064e3590916eaf23bbba2a85ff0edf3c35e881c6208302bfc591ab0c",
+  "software": {
+    "numpy": "2.5.5",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.15.0"
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "purpose": "Align slide-7 two-mirror start-pose conditions with slide-8 observation, PPO, validation, and test setup.",
+  "reused_baseline": "Slide-8 training-duration checkpoints reused for random-position/random-angle at both budgets; this guarantees seed-wise equality for those cells.",
+  "training_start_distribution": "Original slide-7 condition-specific sampling; random values sampled independently then rejected if illegal or already solved.",
+  "observation_note": "All models receive one binary first-reflection-history flag per mirror; values reset each episode and stay true after that mirror first reflects the beam.",
+  "environment": {
+    "max_steps": 100,
+    "max_move": 0.05,
+    "max_rotation": 0.2617993877991494,
+    "gamma": 0.99,
+    "step_cost": 0.01,
+    "success_reward": 10.0,
+    "shaping_scale": 1.0,
+    "invalid_cost": 0.1,
+    "max_reflections": 32,
+    "include_reflection_history": true
+  },
+  "ppo": {
+    "n_steps": 1024,
+    "batch_size": 64,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "n_epochs": 10,
+    "device": "cpu"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "budgets": [
+    131072,
+    262144
+  ],
+  "validation_interval": 16384,
+  "validation_count": 64,
+  "test_count": 128,
+  "validation_bank_sha256": "f887c95879e4005e4995e0501e3ddac95da1e27ecd458b058732fada66f4654e",
+  "test_bank_sha256": "11fec0a6515721268307b76e57f65ecb15d12ed9c941f12301f933ba36697d46",
+  "validation_bank_source": "experiments/runs-controlled-two-mirror-ablations-matched/banks.json:training_duration/262144_steps/validation",
+  "test_bank_source": "experiments/runs-controlled-two-mirror-ablations-matched/banks.json:training_duration/262144_steps/test",
+  "checkpoint_selection": "Highest validation solve rate; ties use higher mean return; exact ties keep earliest.",
+  "reused_checkpoints": [
+    {
+      "budget": 131072,
+      "seed": 0,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/131072_steps/seed-0/best.zip",
+      "sha256": "fa7d80bbf5b109c6f75db5c9ce69cf662e3197434d949c8af6da9a06d296b69b"
+    },
+    {
+      "budget": 131072,
+      "seed": 1,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/131072_steps/seed-1/best.zip",
+      "sha256": "60c2daa15eb11f51cb0326a272f9880b6daccf7abc1268c751265390ad3465b8"
+    },
+    {
+      "budget": 131072,
+      "seed": 2,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/131072_steps/seed-2/best.zip",
+      "sha256": "929d5de9e5b275c65346c87564342ac299332c4be03dd9d838374a8d05e81e03"
+    },
+    {
+      "budget": 131072,
+      "seed": 3,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/131072_steps/seed-3/best.zip",
+      "sha256": "09d099becc51d51dfc94ac37ea56e807663b0f3ded6d9dc6b96bf8b234ae1e48"
+    },
+    {
+      "budget": 131072,
+      "seed": 4,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/131072_steps/seed-4/best.zip",
+      "sha256": "871729917a7d5b9a6dfee8e676f8c702905572beba80722173e8804b45369b43"
+    },
+    {
+      "budget": 262144,
+      "seed": 0,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/262144_steps/seed-0/best.zip",
+      "sha256": "9d19b05da4f44bbde9a92b0c8029115a6dadc45856d5140e1a185601f80b0928"
+    },
+    {
+      "budget": 262144,
+      "seed": 1,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/262144_steps/seed-1/best.zip",
+      "sha256": "c4f531fa110903b57a1e877bf23e9761931bd364da4ca2ace4a9c2bd42532270"
+    },
+    {
+      "budget": 262144,
+      "seed": 2,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/262144_steps/seed-2/best.zip",
+      "sha256": "8e89971a3743cf9a8d30604b63c3aa44c9c83d84287ffe7a2d3698f8d16b3f34"
+    },
+    {
+      "budget": 262144,
+      "seed": 3,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/262144_steps/seed-3/best.zip",
+      "sha256": "7bfc7cc0216c04cdf2ce9c8ec2b01f6f407518ab8bdf5edfce03c4eb73d8cfc6"
+    },
+    {
+      "budget": 262144,
+      "seed": 4,
+      "checkpoint": "experiments/runs-controlled-two-mirror-ablations-matched/training_duration/262144_steps/seed-4/best.zip",
+      "sha256": "0431576422ee93d3b0f4de35b9ff787cb6f7c32106deeb12db8c1ac8153a7d6c"
+    }
+  ],
+  "new_checkpoints": [
+    {
+      "budget": 131072,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 0,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/1_fixed_position_fixed_angle/seed-0/best.zip",
+      "sha256": "1e52fcdc9482ebd8a60a5c103d47f39a0c2caf65c7e3d0ac9bddd87e400a8aa8"
+    },
+    {
+      "budget": 131072,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 1,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/1_fixed_position_fixed_angle/seed-1/best.zip",
+      "sha256": "11fbb142a23a9b8751369fe96ca7c8156043b363a23b0ef52ac79016ef06f94b"
+    },
+    {
+      "budget": 131072,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 2,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/1_fixed_position_fixed_angle/seed-2/best.zip",
+      "sha256": "461cf53c2d93dcc1843613a95a82856db2de4f6f4f9843264e00f8725e9f9f54"
+    },
+    {
+      "budget": 131072,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 3,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/1_fixed_position_fixed_angle/seed-3/best.zip",
+      "sha256": "055f7350c62d4a95b0fa6b4c8aa6e3e414b5a227eb9d58461a1a87ae9d1f70b9"
+    },
+    {
+      "budget": 131072,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 4,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/1_fixed_position_fixed_angle/seed-4/best.zip",
+      "sha256": "e909d0bac091aaf2c4be48599acd03fb49f557734a95a50b2f0cd78618dfb482"
+    },
+    {
+      "budget": 131072,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 0,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/2_fixed_position_random_angle/seed-0/best.zip",
+      "sha256": "c5e4644ed1680fb45a9a6726d55afb4636d99abf098481d5390f88c333aaaaad"
+    },
+    {
+      "budget": 131072,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 1,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/2_fixed_position_random_angle/seed-1/best.zip",
+      "sha256": "d5aa5023d8ac95477ff3bae8fb0e9e18ed6f9261abc8e1570e099db239dce299"
+    },
+    {
+      "budget": 131072,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 2,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/2_fixed_position_random_angle/seed-2/best.zip",
+      "sha256": "4be9b755a90cbdae2fef6bf52c52e010da8490255a8225f22fd589bb9d07969b"
+    },
+    {
+      "budget": 131072,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 3,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/2_fixed_position_random_angle/seed-3/best.zip",
+      "sha256": "3ce2bd86d3d1d359cda46e47e95087ecb6f2308d83ba1b9699ff379b23cc40a4"
+    },
+    {
+      "budget": 131072,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 4,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/2_fixed_position_random_angle/seed-4/best.zip",
+      "sha256": "27fdbab1d3475fd19a8aa7c4e001b00c5dd96eba451f09ffcbcf1520e3aeb03b"
+    },
+    {
+      "budget": 131072,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 0,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/3_random_position_fixed_angle/seed-0/best.zip",
+      "sha256": "91c0a2f6cf8442c770404adbbd0f1a6f07d4ead0a141d97bf1d623d8bd3eaddc"
+    },
+    {
+      "budget": 131072,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 1,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/3_random_position_fixed_angle/seed-1/best.zip",
+      "sha256": "b8d019e07f477e281c55c486c3f07397068198499994f7b98578696e45e4d5cc"
+    },
+    {
+      "budget": 131072,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 2,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/3_random_position_fixed_angle/seed-2/best.zip",
+      "sha256": "d405a76423c8892af3e096e66dd4d91276d4fc0f81053b74486d1a58c79467c8"
+    },
+    {
+      "budget": 131072,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 3,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/3_random_position_fixed_angle/seed-3/best.zip",
+      "sha256": "8a6becd75cbbb7ccb2b716a3b7dd2e14e57038c57d380f544f003301bc2c9416"
+    },
+    {
+      "budget": 131072,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 4,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/131072/3_random_position_fixed_angle/seed-4/best.zip",
+      "sha256": "cce8fc30ca86f7b6bea9290d8cc7ca8d7416c024164e1d15d6a9a3ce2867ae02"
+    },
+    {
+      "budget": 262144,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 0,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/1_fixed_position_fixed_angle/seed-0/best.zip",
+      "sha256": "4bc9ede176b8e6ff916f9d7f85eaa97ccf0a6f14e6cf60e6fd5469b70387d8cb"
+    },
+    {
+      "budget": 262144,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 1,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/1_fixed_position_fixed_angle/seed-1/best.zip",
+      "sha256": "768bf341206d4f3b77208867eb315452db7b81e9bbe36ac386d6c7ecf5339a4f"
+    },
+    {
+      "budget": 262144,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 2,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/1_fixed_position_fixed_angle/seed-2/best.zip",
+      "sha256": "2c7b67591001889d5472ab5405bb96ad9986729c407807dfc23c5d51f38fcfd9"
+    },
+    {
+      "budget": 262144,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 3,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/1_fixed_position_fixed_angle/seed-3/best.zip",
+      "sha256": "3159bac20743966b2a043972e920dc0063dea21b637b1209b701532ba2c5826f"
+    },
+    {
+      "budget": 262144,
+      "condition": "1_fixed_position_fixed_angle",
+      "seed": 4,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/1_fixed_position_fixed_angle/seed-4/best.zip",
+      "sha256": "ef2c84e89d179244fd53e65f8d37899b28d12631a2d9538992d98e486b88ba28"
+    },
+    {
+      "budget": 262144,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 0,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/2_fixed_position_random_angle/seed-0/best.zip",
+      "sha256": "419e9bb5b7d9eb419516396f2a54d08c38cfba6ef577464e94da3bcb8f11c155"
+    },
+    {
+      "budget": 262144,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 1,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/2_fixed_position_random_angle/seed-1/best.zip",
+      "sha256": "3ff69b11352224609666c6f78821c051acf2970451e17a998ece74b9392d95f2"
+    },
+    {
+      "budget": 262144,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 2,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/2_fixed_position_random_angle/seed-2/best.zip",
+      "sha256": "a0f9575c7636127dd64a844a37bc9f8f40b810f234b05b09e210d16622a6c92b"
+    },
+    {
+      "budget": 262144,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 3,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/2_fixed_position_random_angle/seed-3/best.zip",
+      "sha256": "27eb7cc1452868b45c40830fcff185106ee74fd430d56af1e8ed6fbb29093031"
+    },
+    {
+      "budget": 262144,
+      "condition": "2_fixed_position_random_angle",
+      "seed": 4,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/2_fixed_position_random_angle/seed-4/best.zip",
+      "sha256": "31c8ee2418c106bfeab55266ccadf5da032bb349b0394e43feb4b4bbac451feb"
+    },
+    {
+      "budget": 262144,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 0,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/3_random_position_fixed_angle/seed-0/best.zip",
+      "sha256": "66d2db501946bb9b449190981759321ed1cc4b66a9430fa4f5ebc1c65a9b90e1"
+    },
+    {
+      "budget": 262144,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 1,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/3_random_position_fixed_angle/seed-1/best.zip",
+      "sha256": "453ab041fedf6fb4407c871e6372f4d6c2c3796783e7286c88aac7ebfc37a878"
+    },
+    {
+      "budget": 262144,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 2,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/3_random_position_fixed_angle/seed-2/best.zip",
+      "sha256": "635aba780f10b2d26b95e5cae3a4332550286496a0a366ffcd484e9b862f41e9"
+    },
+    {
+      "budget": 262144,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 3,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/3_random_position_fixed_angle/seed-3/best.zip",
+      "sha256": "ee4c2d74eef842ddeeb56b6b606b19e16af1e4250dc1d2daf227bd763247c248"
+    },
+    {
+      "budget": 262144,
+      "condition": "3_random_position_fixed_angle",
+      "seed": 4,
+      "checkpoint": "experiments/runs-two-mirror-start-diversity-history-aligned/262144/3_random_position_fixed_angle/seed-4/best.zip",
+      "sha256": "f27e39341e2c0b3ceaff1ae42f7d7b3e1fae902247c26b24e26d0c23b358565d"
+    }
+  ]
+}
